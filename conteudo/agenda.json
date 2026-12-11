@@ -1,705 +1,642 @@
 [
- {
-  "id": "o-espectro-couracado-potemkin",
-  "data": "2026-12-03",
-  "hora": "21:00",
-  "titulo": "Sessões \"O Espectro\": O Couraçado Potemkin",
-  "tipo": "Cultura",
-  "local": "Centro de Trabalho de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/o-espectro-couracado-potemkin.jpg",
-  "texto": "O Espectro arranca com cinema! A primeira sessão abre com uma obra incontornável: \"O Couraçado Potemkin\" (1925), de Serguei Eisenstein.\n\nOdessa, 1905. Fartos de maus-tratos e de carne podre, os marinheiros do couraçado Potemkin revoltam-se contra os oficiais. A revolta passa do navio para a cidade, onde o povo se junta aos amotinados, até à repressão brutal das tropas czaristas na célebre escadaria de Odessa.\n\nMais de um século depois, o filme continua a lembrar que a dignidade não se pede, conquista-se. E que a força está na unidade de quem trabalha.\n\nA entrada é livre. Confirma a tua presença."
- },
- {
-  "id": "almoco-mensal-do-pcp-novembro-2026",
-  "data": "2026-11-26",
-  "hora": "",
-  "titulo": "Almoço mensal do PCP",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/almoco-mensal-do-pcp-novembro-2026.jpg",
-  "texto": "O último almoço do ano foi em Benavente. Obrigado a todos os que se juntaram a nós para conviver, conversar e fazer o balanço de um ano de trabalho e luta no concelho.\n\nEm Janeiro voltamos, desta vez em Samora Correia. Garante já o teu lugar!"
- },
- {
-  "id": "magusto-cdu-barrosa-2026",
-  "titulo": "Magusto da CDU",
-  "tipo": "Convívio",
-  "data": "2026-11-22",
-  "hora": "",
-  "local": "Barrosa",
-  "freguesia": "Barrosa",
-  "foto": "fotos/magusto-cdu-barrosa-2026.jpg",
-  "texto": "Realizou-se a 22 de Novembro de 2026, na freguesia da Barrosa, o Magusto da CDU.\n\nUma tarde de convívio e de troca de ideias que permitiu aprofundar a reflexão sobre a acção da CDU e o seu trabalho futuro em prol das populações e do município, bem como prestar contas aos nossos activistas sobre o início do novo mandato autárquico.\n\nO momento de convívio e lanche, com as tradicionais castanhas e água-pé, trouxe calor humano a uma tarde em que o Inverno já se fez sentir."
- },
- {
-  "id": "almoco-convivio-mensal-outubro-2026",
-  "data": "2026-10-29",
-  "hora": "",
-  "titulo": "Almoço-convívio mensal",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/almoco-convivio-mensal-outubro-2026.jpg",
-  "texto": "Depois da pausa de Verão, retomámos os nossos almoços-convívio mensais. Um momento de encontro e de convívio entre camaradas e amigos, à mesa e à conversa sobre a vida das nossas gentes, os problemas do concelho e a luta que temos pela frente.\n\nQueres participar no próximo almoço? Contacta-nos. Todos são bem-vindos."
- },
- {
-  "id": "sardinhada-cdu-2026-barrosa",
-  "data": "2026-06-07",
-  "hora": "",
-  "titulo": "Sardinhada CDU 2026",
-  "tipo": "Convívio",
-  "local": "Vale da Asseiceira",
-  "freguesia": "Barrosa",
-  "foto": "fotos/sardinhada-cdu-2026-barrosa.jpg",
-  "texto": "O Vale da Asseiceira, na Barrosa, encheu-se na tarde de 7 de Junho de convívio, alegria e camaradagem.\n\nVárias gerações de apoiantes, simpatizantes, eleitos e militantes juntaram-se para reafirmar a vontade comum de continuar a trabalhar por uma vida melhor no concelho de Benavente, em todas as suas freguesias."
- },
- {
-  "id": "xii-assembleia-da-organizacao-regional-de-santarem",
-  "titulo": "XII Assembleia da Organização Regional de Santarém do PCP",
-  "tipo": "Reunião",
-  "data": "2026-05-30",
-  "hora": "",
-  "local": "",
-  "freguesia": "",
-  "foto": "fotos/xii-assembleia-da-organizacao-regional-de-santarem.jpg",
-  "texto": "Delegados e convidados da Organização Concelhia de Benavente do PCP à XII Assembleia da Organização Regional de Santarém.\n\nConfiança e luta pelos valores de Abril no distrito de Santarém!"
- },
- {
-  "id": "reuniao-de-eleitos-cdu-concelho-de-benavente-2026",
-  "titulo": "Reunião de eleitos da CDU no concelho de Benavente",
-  "tipo": "Reunião",
-  "data": "2026-04-22",
-  "hora": "",
-  "local": "",
-  "freguesia": "",
-  "foto": "fotos/reuniao-de-eleitos-cdu-concelho-de-benavente-2026.jpg",
-  "texto": "A CDU reuniu eleitos de todos os órgãos autárquicos em que tem representação, com o objectivo de fazer o balanço dos primeiros meses de mandato e coordenar o trabalho para os meses seguintes."
- },
- {
-  "id": "almoco-105-aniversario-do-pcp",
-  "data": "2026-03-07",
-  "hora": "",
-  "titulo": "Almoço comemorativo do 105.º aniversário do PCP",
-  "tipo": "Convívio",
-  "local": "ADRA",
-  "freguesia": "Benavente",
-  "foto": "fotos/almoco-105-aniversario-do-pcp.jpg",
-  "texto": "Muitas dezenas de militantes e simpatizantes do PCP juntaram-se no dia 7 de Março para celebrar mais um aniversário deste grande colectivo.\n\nUm almoço participado e animado, com uma forte presença de jovens, reforçando a certeza de todos quanto à determinação de novos e antigos militantes de que é possível um país mais justo, mais fraterno, mais desenvolvido - um Portugal com Futuro.\n\nSaudamos os dois novos camaradas que, num acto de coragem e de determinação, decidiram tomar Partido e aderir ao PCP.\n\nUm agradecimento à ADRA por nos ter recebido no seu espaço tão amavelmente."
- },
- {
-  "id": "comicio-cdu-samora-correia-paulo-raimundo-2025",
-  "titulo": "Futuro de Confiança com Honestidade e Competência: comício da CDU com Paulo Raimundo",
-  "tipo": "Sessão e debate",
-  "data": "2025-10-09",
-  "hora": "",
-  "local": "Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/comicio-cdu-samora-correia-paulo-raimundo-2025.jpg",
-  "texto": "\"É um orgulho estar aqui novamente, aqui este concelho com obra à vista, neste concelho com uma gestão autárquica ao serviço - e só ao serviço - da população.\"\n\nFoi com estas palavras que Paulo Raimundo, secretário-geral do PCP, iniciou a sua intervenção no grande comício da CDU em Samora Correia. Um comício com centenas de apoiantes e activistas da CDU, onde se reafirmou a confiança nesta grande obra colectiva e numa grande vitória nas eleições autárquicas de domingo, 12 de Outubro.\n\nDia 12 de Outubro, vote com confiança, vote CDU!"
- },
- {
-  "id": "manha-em-familia-parque-25-de-abril-2025",
-  "titulo": "Manhã em Família",
-  "tipo": "Convívio",
-  "data": "2025-10-06",
-  "hora": "",
-  "local": "Parque 25 de Abril",
-  "freguesia": "Benavente",
-  "foto": "fotos/manha-em-familia-parque-25-de-abril-2025.jpg",
-  "texto": "Porque é com actos e acções concretas que se afirma a política (a política diferente, alternativa, centrada na qualidade de vida dos trabalhadores, das populações e das crianças, sempre das crianças), a CDU trouxe para a rua uma das suas principais propostas para o mandato na freguesia de Benavente.\n\nCom alegria, jovialidade e muita animação, o Parque 25 de Abril encheu-se de gente para desfrutar das diversas actividades disponíveis para pessoas de todas as idades: dos insufláveis e pinturas faciais para os mais pequenos à petanca e à sueca para os mais velhos, e até uma sessão de actividade física para todas as idades.\n\nPais, filhos e avós juntos numa pequena amostra do que será Benavente com a CDU: vida, dinamização, inclusão."
- },
- {
-  "id": "apresentacao-candidatos-cdu-centro-cultural-samora-correia-2025",
-  "titulo": "Apresentação dos candidatos da CDU à Câmara, Assembleia Municipal e Assembleias de Freguesia",
-  "tipo": "Eleições",
-  "data": "2025-10-03",
-  "hora": "",
-  "local": "Centro Cultural de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/apresentacao-candidatos-cdu-centro-cultural-samora-correia-2025.jpg",
-  "texto": "A 3 de Outubro de 2025, apresentámos no Centro Cultural de Samora Correia os candidatos da CDU à Câmara, à Assembleia Municipal e às Assembleias de Freguesia.\n\nEquipas de homens e mulheres que amam a sua terra, o seu concelho, e que todos os dias lutam para que nele se viva melhor, com dedicação, com honestidade, com competência. Que no seu dia-a-dia, pela sua acção, trazem à nossa comunidade mais e melhor desporto, mais e melhor cultura, um movimento associativo cada vez mais vibrante e em franco crescimento. Homens e mulheres de trabalho que só poderiam estar neste projecto.\n\nAfirmámos também o direito à cultura para todos, enquanto forma de emancipação social e de crescimento pessoal e colectivo, pois um e outro são indissociáveis. O acesso à livre criação e fruição culturais, luta antiga mas tão actual.\n\nUma saudação a todos os que estiveram presentes. Saímos desta noite com a confiança renovada e com nova energia para o resto da campanha."
- },
- {
-  "id": "apresentacao-candidatos-cdu-santo-estevao-2025",
-  "titulo": "Apresentação dos candidatos da CDU na freguesia de Santo Estêvão",
-  "tipo": "Eleições",
-  "data": "2025-09-18",
-  "hora": "",
-  "local": "Junta de Freguesia de Santo Estêvão",
-  "freguesia": "Santo Estêvão",
-  "foto": "fotos/apresentacao-candidatos-cdu-santo-estevao-2025.jpg",
-  "texto": "A CDU apresentou à população da freguesia de Santo Estêvão uma equipa de homens e mulheres que trabalham para preservar a cultura e promover o desenvolvimento de Santo Estêvão e Foros de Almada."
- },
- {
-  "id": "apresentacao-lista-cdu-freguesia-de-benavente-2025",
-  "titulo": "Apresentação da lista da CDU à Freguesia de Benavente",
-  "tipo": "Eleições",
-  "data": "2025-09-02",
-  "hora": "",
-  "local": "Monumento aos Bombeiros",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-lista-cdu-freguesia-de-benavente-2025.jpg",
-  "texto": "Mais de uma centena e meia de simpatizantes, militantes, candidatos ou simplesmente fregueses interessados juntaram-se a 2 de Setembro de 2025 para conhecer a lista da CDU candidata à Freguesia de Benavente.\n\nSão 31 pessoas, de todas as idades, ligadas à vida, envolvidas no movimento associativo, reconhecidas nas suas profissões, valorizadas na sua terra pela sua dedicação, pela sua seriedade, capacidade e envolvimento. A experiência acumulada, aliada ao rejuvenescimento, é a garantia de que não só o projecto mas também a equipa são os que melhor servem a freguesia de Benavente.\n\nHenrique Carlota, candidato a presidente da Junta de Freguesia de Benavente, elencou as prioridades para o mandato, caso o povo entenda reafirmar a sua confiança na CDU (crianças e jovens, defesa e preservação da identidade, espaços públicos, acessibilidades e mais), frisando que \"queremos ganhar para servir\".\n\nPaulo Reis, candidato a presidente da Assembleia Municipal, reafirmou o compromisso de reforçar a participação e a aproximação deste órgão às populações e valorizou a obra realizada pela CDU no município de Benavente ao longo das últimas décadas, rejeitando falsas soluções, populismos e propostas irrealistas.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, apontou o caminho a seguir, com audácia, coragem e vontade de fazer mais e melhor, optimizando e reorganizando os serviços para melhor responder às necessidades das populações e garantindo uma capacidade de execução cada vez maior.\n\nDiogo d'Ávila, do Comité Central do PCP, frisou a confiança no projecto e na equipa apresentada, não deixando de apontar o significado simbólico do local escolhido para esta iniciativa, numa fase da vida nacional marcada pela tragédia dos incêndios que assolaram o País, e recordou as iniciativas do PCP de defesa da floresta e de valorização dos bombeiros que iriam ser votadas na Assembleia da República.\n\nA apresentação da iniciativa ficou a cargo de Sandrina Raquel, candidata a vereadora da Câmara Municipal."
- },
- {
-  "id": "apresentacao-lista-cdu-freguesia-da-barrosa-2025",
-  "titulo": "Apresentação da lista da CDU à Freguesia da Barrosa",
-  "tipo": "Eleições",
-  "data": "2025-08-25",
-  "hora": "",
-  "local": "Barrosa",
-  "freguesia": "Barrosa",
-  "foto": "fotos/apresentacao-lista-cdu-freguesia-da-barrosa-2025.jpg",
-  "texto": "Foram muitas dezenas de pessoas que se juntaram na Barrosa para conhecer a equipa da CDU que se candidata a esta freguesia.\n\nUma equipa com sangue novo, de gente da terra, reconhecida pela sua honestidade, pela sua competência, com provas dadas da sua dedicação à população e à Barrosa.\n\nNelson Lúcio, candidato a presidente da Junta de Freguesia da Barrosa, agradeceu a todos os presentes a moldura humana que ali se formou, afirmou a sua confiança no projecto e nos candidatos e elencou as prioridades da CDU para a freguesia (proximidade, especial atenção aos idosos, uma política que olhe para a juventude e que fixe e atraia os jovens para a freguesia). Apelou ainda à participação popular como a única forma de exercer uma verdadeira democracia, que centre na sua acção e no seu projecto a qualidade de vida das populações.\n\nPaulo Reis, candidato a presidente da Assembleia Municipal, realçou o carácter unitário e progressista da CDU e sublinhou o objectivo de exercer um mandato em que a Assembleia Municipal reforce o seu papel de elemento de participação popular democrática e de garante de transparência e fiscalização, tendo sempre como prioridade a defesa das populações e dos trabalhadores do município.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, saudou os candidatos, afirmou a sua confiança na vitória da CDU em Outubro e explicou como a CDU pretende realizar um mandato de proximidade, articulando entre a Câmara Municipal e as Juntas de Freguesia as soluções para as necessidades do território e das nossas gentes.\n\nCarlos Coutinho, mandatário da candidatura da CDU, reforçou a necessidade de olhar para a juventude como uma camada social com especificidades e necessidades próprias, que requer um olhar atento. Abordou ainda a necessidade de lutar por uma sociedade mais justa, mais fraterna, com menos desigualdades e em que a paz seja um valor universal, recusando a guerra como solução para os conflitos. Recordou os milhares de crianças que todos os anos sofrem às mãos dos interesses da indústria do armamento, com especial brutalidade na Palestina.\n\nA sessão foi apresentada por Rui Semeano, candidato à Assembleia de Freguesia da Barrosa."
- },
- {
-  "id": "apresentacao-da-candidatura-da-cdu-2025",
-  "data": "2025-08-07",
-  "hora": "",
-  "titulo": "Apresentação da candidatura da CDU aos órgãos autárquicos do município",
-  "tipo": "Eleições",
-  "local": "",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-da-candidatura-da-cdu-2025.jpg",
-  "texto": "\"É aqui que o projecto autárquico da CDU se distingue dos demais, colocando o interesse deste nosso território e daqueles que aqui vivem e trabalham na linha da frente.\n\nPorque queremos um concelho que cresça, sim, mas que cresça com identidade, com justiça, com respeito pelas pessoas e pelo território.\"\n\nHélio Justino, candidato a Presidente da Câmara Municipal de Benavente, na grandiosa apresentação da candidatura da CDU aos órgãos autárquicos do município."
- },
- {
-  "id": "apresentacao-lista-cdu-freguesia-de-samora-correia-2025",
-  "titulo": "Apresentação da lista da CDU à Freguesia de Samora Correia",
-  "tipo": "Eleições",
-  "data": "2025-08-02",
-  "hora": "",
-  "local": "Praça da República",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/apresentacao-lista-cdu-freguesia-de-samora-correia-2025.jpg",
-  "texto": "Num ambiente de alegria e confraternização, perto de cem amigos, apoiantes, activistas, candidatos e eleitos da CDU juntaram-se na Praça da República para conhecer a nova equipa liderada por Augusto Marques para a freguesia de Samora Correia.\n\nUma equipa preparada para os novos desafios da freguesia de Samora Correia e para um futuro com muita confiança. Composta por trabalhadores, estudantes e reformados, homens, mulheres e jovens, todos com algo em comum: o seu amor por Samora Correia, a sua vontade de fazer ainda mais e ainda melhor e a sua convicção de que é na CDU que se faz o caminho de desenvolvimento sustentável que queremos para a nossa cidade, bem como para todo o município.\n\nAugusto Marques, então presidente da Junta de Freguesia e candidato, elencou as linhas orientadoras do compromisso eleitoral em construção e expôs a visão de uma Junta de Freguesia ainda mais próxima, mais desburocratizada, constantemente em busca das melhores formas de servir a população.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, agradeceu a todos os que compunham a equipa em funções e apontou o caminho de desenvolvimento que deve ser feito em parceria com a Câmara Municipal.\n\nDiogo d'Ávila, do Comité Central do PCP, valorizou o trabalho da CDU e expressou orgulho e confiança no projecto para Benavente, não deixando de apontar responsabilidades a quem promete tudo no concelho mas impede as soluções na Assembleia da República.\n\nA sessão foi apresentada por Dora Ramos, também candidata à Assembleia de Freguesia de Samora Correia."
- },
- {
-  "id": "sardinhada-da-cdu-em-samora-correia",
-  "data": "2025-06-11",
-  "hora": "",
-  "titulo": "Sardinhada da CDU em Samora Correia",
-  "tipo": "Convívio",
-  "local": "Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/sardinhada-da-cdu-em-samora-correia.jpg",
-  "texto": "100 activistas, militantes e apoiantes estiveram presentes na Sardinhada da CDU em Samora Correia, com a presença de Hélio Justino, candidato da CDU a Presidente da Câmara de Benavente nas próximas eleições autárquicas.\n\nNum ambiente de alegria e confraternização reafirmou-se a confiança de que a CDU é a força que melhor conhece e pode responder às necessidades do município com este projecto assente no Trabalho, na Honestidade e na Competência.\n\n\"Somos um município que não tem nenhum problema em comparar-se com todos os outros da nossa região. Temos áreas em que fazemos um trabalho de excelência: a educação, a promoção turística que tem crescido muito nos últimos anos, a acção social, a cultura em que somos exemplares, a área do movimento associativo na qual o nosso município é absolutamente diferenciador.\"\n\nHélio Justino, candidato da CDU a Presidente da Câmara Municipal de Benavente."
- },
- {
-  "id": "documentario-aqueles-que-ficaram",
-  "data": "2025-04-19",
-  "hora": "",
-  "titulo": "Aqueles que ficaram (em toda a parte todo o mundo tem)",
-  "tipo": "Cultura",
-  "local": "",
-  "freguesia": "Benavente",
-  "foto": "fotos/documentario-aqueles-que-ficaram.jpg",
-  "texto": "Casa cheia para assistir ao documentário \"Aqueles que ficaram (em toda a parte todo o mundo tem)\" e conversar com a realizadora, Marianela Valverde, ela própria filha de um preso político, e com Herculana Velez, filha de presos políticos e interveniente neste documentário.\n\nUma justa homenagem a quem tudo deu pela liberdade do povo português e pelo derrube do fascismo."
- },
- {
-  "id": "jantar-104-aniversario-do-pcp",
-  "data": "2025-03-21",
-  "hora": "",
-  "titulo": "Jantar do 104.º aniversário do PCP",
-  "tipo": "Convívio",
-  "local": "Porto Alto",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/jantar-104-aniversario-do-pcp.jpg",
-  "texto": "Cerca de uma centena de militantes e amigos do PCP juntaram-se na sexta-feira, 21 de Março, no Porto Alto, freguesia de Samora Correia, para assinalar o 104.º aniversário deste grande Partido - o Partido Comunista Português.\n\nNum ambiente fraternal e animado os amigos do PCP e da CDU puderam conviver e reafirmar o seu apoio a este projecto de melhoria da qualidade de vida e das condições de trabalho do nosso povo, defesa do ambiente e da soberania nacional, do desenvolvimento económico produtivo e ligado às necessidades do povo e do País, de igualdade, progresso, justiça social e Paz.\n\nFoi uma noite animada e repleta de anúncios que faremos publicar nos próximos dias, preparando assim a construção das intensas batalhas eleitorais que se avizinham.\n\nAfirmamos aqui a confiança no projecto do PCP, um Partido centenário, o mais antigo mas simultaneamente o mais jovem em Portugal, um Partido com muito mais Futuro do que História porque é o único capaz de responder à exigência maior do momento histórico que atravessamos - a superação revolucionária do capitalismo e construção do Socialismo e do Comunismo em Portugal."
- },
- {
-  "id": "apresentacao-dossier-privatizacao-da-ana",
-  "data": "2025-02-21",
-  "hora": "",
-  "titulo": "Apresentação do Dossier \"Privatização da ANA: Assalto aos Aeroportos\"",
-  "tipo": "Sessão e debate",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-dossier-privatizacao-da-ana.jpg",
-  "texto": "Foram muitos os que estiveram presentes na sexta-feira, 21 de Fevereiro, no Centro de Trabalho do PCP para assistir à denúncia do crime económico e político que representou a privatização dos aeroportos nacionais.\n\nDiogo d'Ávila, do CC do PCP e do executivo da Direcção da Organização Regional de Santarém do PCP, dirigiu os trabalhos desta iniciativa.\n\nVasco Cardoso, da Comissão Política do Comité Central do PCP, apresentou o livro e expôs o seu conteúdo.\n\nCarlos Coutinho, Presidente da Câmara Municipal de Benavente e membro da Direcção da Organização Regional de Santarém do PCP, abordou os impactos que esta infraestrutura terá no concelho de Benavente e o trabalho desenvolvido pela autarquia para garantir a defesa dos interesses da população do concelho."
- },
- {
-  "id": "almoco-convivio-com-bernardino-soares",
-  "data": "2025-02-10",
-  "hora": "",
-  "titulo": "Almoço-Convívio com Bernardino Soares",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/almoco-convivio-com-bernardino-soares.jpg",
-  "texto": "No dia 10 de Fevereiro, realizou-se o Almoço-Convívio no Centro de Trabalho de Benavente.\n\nO almoço contou com a presença de várias dezenas de militantes e amigos do PCP e da CDU e dos camaradas Diogo d'Ávila, do Secretariado da Direcção da Organização Regional de Santarém do PCP, e Bernardino Soares, do Comité Central do PCP.\n\nNa sua intervenção o camarada Bernardino Soares analisou a situação política nacional e abordou as questões das eleições autárquicas que se avizinham."
- },
- {
-  "id": "reabertura-do-centro-de-trabalho-de-benavente",
-  "data": "2025-01-20",
-  "hora": "",
-  "titulo": "Reabertura do Centro de Trabalho de Benavente",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/reabertura-do-centro-de-trabalho-de-benavente.jpg",
-  "texto": "Na segunda-feira, 20 de Janeiro, deu-se a grande reabertura do Centro de Trabalho do PCP em Benavente.\n\nEste dia foi o culminar de várias semanas de trabalho militante, em que os camaradas, com o seu trabalho, deram corpo a este projecto de reabertura do espaço do Partido com frente para uma das principais avenidas da nossa vila.\n\nContámos com a presença de muitos camaradas e amigos do PCP, bem como eleitos da CDU, que vieram dar o seu apoio, conviver e partilhar experiências e ideias.\n\nCom a reabertura do Centro de Trabalho, que se quer diária, o Partido está assim mais presente e próximo dos seus militantes, dos trabalhadores e da população da vila de Benavente.\n\nObrigado a todos os presentes.\n\nUm agradecimento especial às dezenas de mensagens de saudação e solidariedade que recebemos de camaradas que, pelos mais variados motivos, não puderam estar presentes.\n\nA Luta continua! Viva o PCP!"
- },
- {
-  "id": "tira-a-cultura-da-chuva",
-  "data": "2024-11-23",
-  "hora": "",
-  "titulo": "Tira a Cultura da Chuva!",
-  "tipo": "Cultura",
-  "local": "Cine-Teatro de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/tira-a-cultura-da-chuva.jpg",
-  "texto": "Foi uma grande iniciativa organizada pelo PCP em defesa do 1% para a Cultura!\n\nCriou-se e fruiu-se da cultura e afirmou-se e defendeu-se esse direito da melhor forma possível - exercendo-o! Contámos com a participação de vários artistas locais, aos quais agradecemos e saudamos, e com a intervenção do camarada Júlio Costa, dos organismos executivos da DORSA.\n\nO PCP reafirma que continuará a lutar por um verdadeiro serviço público de cultura e pelo direito à criação e fruição culturais, garantindo pelo menos 1% do OE para a Cultura."
- },
- {
-  "id": "jantar-da-cdu-no-centro-social-do-porto-alto",
-  "data": "2024-11-22",
-  "hora": "",
-  "titulo": "Grande jantar da CDU no Centro Social do Porto Alto",
-  "tipo": "Convívio",
-  "local": "Centro Social do Porto Alto",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/jantar-da-cdu-no-centro-social-do-porto-alto.jpg",
-  "texto": "Perto de uma centena de pessoas juntou-se na sexta-feira, 22 de Novembro, num jantar de apoio à CDU, num convívio fraterno e de onde saímos reforçados para o ano que se avizinha.\n\nNa iniciativa contámos com a intervenção de Augusto Marques, presidente da Junta de Freguesia de Samora Correia, e uma saudação de Diogo d'Ávila, do Comité Central do PCP.\n\nCDU - Sempre contigo, para o que der e vier!"
- },
- {
-  "id": "almoco-convivio-centro-de-trabalho-benavente-2024",
-  "data": "2024-10-22",
-  "hora": "",
-  "titulo": "Almoço-convívio no Centro de Trabalho de Benavente",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/almoco-convivio-centro-de-trabalho-benavente-2024.jpg",
-  "texto": "Realizou-se no dia 22 de Outubro, no Centro de Trabalho de Benavente do PCP, um almoço-convívio que contou com mais de duas dezenas de militantes e amigos do Partido Comunista Português no concelho, bem como eleitos da CDU nos órgãos da autarquia.\n\nA organização concelhia de Benavente do PCP continua e continuará o seu trabalho de alargamento, contacto e esclarecimento com os trabalhadores, a população, os simpatizantes e os militantes.\n\nA luta continua!"
- },
- {
-  "id": "reabertura-do-centro-de-trabalho-de-samora-correia",
-  "data": "2024-07-26",
-  "hora": "",
-  "titulo": "Reabertura do Centro de Trabalho de Samora Correia",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/reabertura-do-centro-de-trabalho-de-samora-correia.jpg",
-  "texto": "No dia 26 de Julho deu-se a grande reabertura do Centro de Trabalho do PCP em Samora Correia.\n\nContámos com a presença de duas dezenas de camaradas e amigos do PCP, bem como eleitos da CDU, que vieram dar o seu apoio, conviver e partilhar experiências e ideias.\n\nCom a reabertura diária do Centro de Trabalho o PCP está assim mais presente e próximo dos seus militantes, dos trabalhadores e da população da cidade de Samora Correia.\n\nObrigado a todos os presentes. Um agradecimento especial às dezenas de mensagens de saudação e solidariedade que recebemos de camaradas que, pelos mais variados motivos, não puderam estar presentes."
- },
- {
-  "id": "audicao-novo-aeroporto-terceira-travessia-alta-velocidade",
-  "data": "2024-07-08",
-  "hora": "",
-  "titulo": "Audição «Novo Aeroporto de Lisboa, Terceira Travessia e Alta Velocidade Ferroviária - recuperar atrasos, desenvolver o País»",
-  "tipo": "Sessão e debate",
-  "local": "Assembleia da República, Lisboa",
-  "freguesia": "",
-  "foto": "",
-  "texto": "Intervenção de Carlos Coutinho, Presidente da Câmara Municipal de Benavente, na Audição organizada pelo Grupo Parlamentar do PCP.\n\nA Audição contou com a presença de sindicatos, autarquias, plataformas de utentes, representantes das Ordens dos Engenheiros e dos Economistas, entre outras entidades.\n\nEm debate estiveram os projectos anunciados:\n\n- o Novo Aeroporto de Lisboa\n- o transporte ferroviário de alta velocidade\n- a Terceira Travessia do Tejo",
-  "links": [
-   {
-    "url": "https://www.facebook.com/share/v/1ACwZ9b9Y2/",
-    "texto": "Ver a intervenção de Carlos Coutinho"
-   },
-   {
-    "url": "https://www.youtube.com/watch?v=qHmi1lcDQfU",
-    "texto": "Assistir à audição completa"
-   }
-  ]
- },
- {
-  "id": "convivio-abril-e-mais-futuro-jcp",
-  "data": "2024-04-24",
-  "hora": "",
-  "titulo": "Convívio \"Abril É Mais Futuro\"",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/convivio-abril-e-mais-futuro-jcp.jpg",
-  "texto": "Foi assim o convívio \"Abril É Mais Futuro\" organizado pela Juventude Comunista Portuguesa na noite que marcou os 50 anos da Revolução de Abril.\n\nVárias dezenas de jovens marcaram presença e afirmaram que a juventude está com Abril e as suas conquistas. Reafirmaram assim que Abril é mais escola pública, mais SNS, mais transportes, mais salário, mais igualdade e muito mais. Abril é também combater as discriminações e as suas causas, lutar por um País mais democrático, mais justo, mais desenvolvido, mais soberano.\n\nComo disse Lénine, \"A juventude é a chama mais viva da revolução\".\n\nViva a JCP! Viva o PCP! 25 de Abril sempre, fascismo nunca mais!"
- },
- {
-  "id": "convivio-juventude-em-luta-jcp",
-  "data": "2024-03-29",
-  "hora": "",
-  "titulo": "Convívio \"Juventude em Luta\"",
-  "tipo": "Convívio",
-  "local": "Centro de Trabalho de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/convivio-juventude-em-luta-jcp.jpg",
-  "texto": "Convívio \"Juventude em Luta\" da JCP de Benavente.\n\nDezenas de jovens marcaram presença ao longo da noite no convívio dos jovens comunistas, que assinalou o início da mobilização para as comemorações do 25 de Abril e do 1.º de Maio e permitiu o convívio e a troca de experiências entre os jovens do concelho e da região.\n\nViva a juventude! Viva a JCP! Viva o PCP!"
- },
- {
-  "id": "plenarios-pcp-benavente-samora-correia-2024",
-  "data": "2024-03-22",
-  "hora": "",
-  "titulo": "Plenários de militantes e simpatizantes do PCP",
-  "tipo": "Reunião",
-  "local": "Benavente e Samora Correia",
-  "freguesia": "",
-  "foto": "fotos/plenarios-pcp-benavente-samora-correia-2024.jpg",
-  "texto": "Realizaram-se a 22 de Março de 2024, em Benavente e Samora Correia, os plenários de militantes e simpatizantes do PCP, centrados na análise dos resultados das eleições legislativas e na definição de tarefas imediatas e linhas de trabalho a nível local.\n\nForam dos plenários mais participados dos últimos anos, o que é de valorizar.\n\nCom confiança inabalável nos trabalhadores, nas populações, nos seus militantes e amigos, o PCP continuará a intervir em defesa dos valores de Abril em todas as esferas da vida. A luta continua!"
- },
- {
-  "id": "almoco-cdu-samora-correia-legislativas-2024",
-  "data": "2024-03-02",
-  "hora": "",
-  "titulo": "Almoço de apoiantes da CDU em Samora Correia",
-  "tipo": "Convívio",
-  "local": "Casa do Povo",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/almoco-cdu-samora-correia-legislativas-2024.jpg",
-  "texto": "No âmbito da campanha para as eleições legislativas, realizou-se a 2 de Março de 2024 um grande almoço de apoiantes da CDU na Casa do Povo de Samora Correia, com a presença do cabeça de lista pelo distrito de Santarém, Bernardino Soares, e dos também candidatos à Assembleia da República Hélio Justino e Margarida Vieira."
- },
- {
-  "id": "tribuna-publica-transportes-samora-correia-2024",
-  "data": "2024-02-27",
-  "hora": "",
-  "titulo": "Tribuna pública em defesa de mais e melhores transportes públicos",
-  "tipo": "Acção e protesto",
-  "local": "Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "",
-  "texto": "Realizou-se a 27 de Fevereiro de 2024, em Samora Correia, uma tribuna pública em defesa de mais e melhores transportes públicos.\n\nContámos com o contributo de activistas da Juventude CDU, que partilharam a sua experiência enquanto utentes dos serviços de transportes privatizados da região, e com uma saudação e intervenção de Augusto Marques, presidente da Junta de Freguesia de Samora Correia eleito pela CDU.\n\nPelo direito à mobilidade, por passes regionais a 20€, pela constituição de operadores públicos que respondam às necessidades das populações e salvaguardem o ambiente: a 10 de Março, vota CDU!"
- },
- {
-  "id": "sardinhada-accao-de-afirmacao-cdu-samora-correia-2023",
-  "data": "2023-06-18",
-  "hora": "",
-  "titulo": "Sardinhada de arranque da acção de afirmação da CDU",
-  "tipo": "Convívio",
-  "local": "Zona Ribeirinha",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/sardinhada-accao-de-afirmacao-cdu-samora-correia-2023.jpg",
-  "texto": "Iniciando a acção de afirmação da CDU, realizou-se a 18 de Junho de 2023 uma sardinhada na Zona Ribeirinha de Samora Correia.\n\nNos dias seguintes, os eleitos e activistas do concelho de Benavente estiveram em contacto com as populações, ouvindo os seus problemas e divulgando as propostas e soluções da CDU."
- },
- {
-  "id": "encontro-com-independentes-benavente-2023",
-  "data": "2023-05-06",
-  "hora": "",
-  "titulo": "Encontro com independentes",
-  "tipo": "Sessão e debate",
-  "local": "Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/encontro-com-independentes-benavente-2023.jpg",
-  "texto": "O PCP realizou a 6 de Maio de 2023 mais um encontro com independentes sobre a situação, os problemas e as aspirações da população da freguesia de Benavente, sob o lema \"Viver melhor na nossa terra\".\n\nDo encontro saíram valiosos contributos sobre a realidade do concelho e sugestões para melhorar as condições de vida da sua população."
- },
- {
-  "id": "encontro-cdu-concelho-de-benavente-barrosa-2022",
-  "data": "2022-11-19",
-  "hora": "",
-  "titulo": "Encontro CDU - Concelho de Benavente",
-  "tipo": "Reunião",
-  "local": "Centro Social da Barrosa",
-  "freguesia": "Barrosa",
-  "foto": "fotos/encontro-cdu-concelho-de-benavente-barrosa-2022.jpg",
-  "texto": "Decorreu a 19 de Novembro de 2022, no Centro Social da Barrosa, o Encontro CDU do concelho de Benavente."
- },
- {
-  "id": "debate-novo-aeroporto-de-lisboa-proposta-do-pcp-2022",
-  "data": "2022-07-14",
-  "hora": "21:00",
-  "titulo": "Debate \"O novo Aeroporto de Lisboa e a proposta do PCP\"",
-  "tipo": "Sessão e debate",
-  "local": "Junta de Freguesia de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "",
-  "texto": ""
- },
- {
-  "id": "xi-assembleia-da-organizacao-regional-de-santarem",
-  "data": "2022-06-11",
-  "hora": "",
-  "titulo": "XI Assembleia da Organização Regional de Santarém do PCP",
-  "tipo": "Reunião",
-  "local": "Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/xi-assembleia-da-organizacao-regional-de-santarem.jpg",
-  "texto": "Decorreu a 11 de Junho de 2022, em Benavente, a XI Assembleia da Organização Regional de Santarém do PCP, sob o lema \"Com os trabalhadores e as populações - Organizar, Intervir, Lutar\".\n\nOs problemas do país, como o aumento do custo de vida, os baixos salários e o fraco investimento público dirigido à criação de infra-estruturas de desenvolvimento e de apoio e estímulo às actividades produtivas, foram o tema central da reunião magna da organização.\n\n\"Acabámos de tomar importantes decisões para o desenvolvimento do nosso trabalho em defesa dos trabalhadores e das populações deste distrito, mas também para a melhoria do funcionamento e reforço do nosso Partido para assegurar com êxito essa defesa\", afirmou Jerónimo de Sousa no encerramento da Assembleia."
- },
- {
-  "id": "debate-situacao-internacional-benavente-2022",
-  "data": "2022-03-23",
-  "hora": "",
-  "titulo": "Debate sobre a situação internacional",
-  "tipo": "Sessão e debate",
-  "local": "Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/debate-situacao-internacional-benavente-2022.jpg",
-  "texto": "Realizou-se a 23 de Março de 2022 uma iniciativa de debate sobre as questões da situação internacional, promovida pela Comissão Concelhia de Benavente, que contou com dezenas de participantes e permitiu aprofundar o conhecimento e a troca de opiniões, particularmente sobre a situação que então se vivia no Leste da Europa.\n\nNesta iniciativa, que contou com a presença de Maurício Miguel, da Secção Internacional do PCP, ficou clara a posição do PCP de defesa da paz e da cooperação entre os povos."
- },
- {
-  "id": "comicio-cdu-samora-correia-2022",
-  "data": "2022-01-25",
-  "hora": "21:00",
-  "titulo": "Comício da CDU",
-  "tipo": "Sessão e debate",
-  "local": "Centro Cultural de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/comicio-cdu-samora-correia-2022.jpg",
-  "texto": "Com a presença de João Ferreira, membro da Comissão Política do Comité Central do PCP.\n\nCDU em crescendo, com casa cheia no comício em Samora Correia."
- },
- {
-  "id": "sessao-publica-juventude-com-direitos-2021",
-  "data": "2021-12-20",
-  "hora": "18:15",
-  "titulo": "Sessão pública \"Juventude com direitos\"",
-  "tipo": "Sessão e debate",
-  "local": "Centro de Trabalho do PCP",
-  "freguesia": "Benavente",
-  "foto": "",
-  "texto": ""
- },
- {
-  "id": "encontro-cdu-centro-cultural-de-benavente-2021",
-  "data": "2021-11-13",
-  "hora": "",
-  "titulo": "Encontro CDU",
-  "tipo": "Reunião",
-  "local": "Centro Cultural de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/encontro-cdu-centro-cultural-de-benavente-2021.jpg",
-  "texto": "Decorreu a 13 de Novembro de 2021, no Centro Cultural de Benavente, um Encontro CDU."
- },
- {
-  "id": "plenario-situacao-politica-e-social-2021",
-  "data": "2021-11-07",
-  "hora": "15:00",
-  "titulo": "Plenário sobre a situação política e social",
-  "tipo": "Reunião",
-  "local": "Palácio do Infantado",
-  "freguesia": "Samora Correia",
-  "foto": "",
-  "texto": ""
- },
- {
-  "id": "plenario-militantes-freguesia-de-benavente-2021",
-  "data": "2021-10-20",
-  "hora": "",
-  "titulo": "Plenário de militantes da freguesia de Benavente",
-  "tipo": "Reunião",
-  "local": "Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/plenario-militantes-freguesia-de-benavente-2021.jpg",
-  "texto": "A 20 de Outubro de 2021, na freguesia de Benavente, militantes do PCP discutiram os resultados das eleições e a situação política, reafirmando o compromisso de prosseguir o trabalho em defesa dos trabalhadores e da população!"
- },
- {
-  "id": "sessao-publica-cdu-jeronimo-de-sousa-2021",
-  "data": "2021-09-21",
-  "hora": "19:00",
-  "titulo": "Sessão pública da CDU com Jerónimo de Sousa",
-  "tipo": "Sessão e debate",
-  "local": "Auditório da SFUS",
-  "freguesia": "Samora Correia",
-  "foto": "",
-  "texto": "Com a presença de Jerónimo de Sousa, secretário-geral do PCP."
- },
- {
-  "id": "espectaculo-vitorino-salome-2021",
-  "data": "2021-09-14",
-  "hora": "21:00",
-  "titulo": "Espectáculo com Vitorino Salomé",
-  "tipo": "Cultura",
-  "local": "Cine-Teatro de Benavente",
-  "freguesia": "Benavente",
-  "foto": "",
-  "texto": ""
- },
- {
-  "id": "apresentacao-candidatos-af-benavente-2021",
-  "data": "2021-09-01",
-  "hora": "18:30",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Benavente",
-  "tipo": "Eleições",
-  "local": "Fonte de Santo António",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-candidatos-af-benavente-2021.jpg",
-  "texto": "Autárquicas 2021. Decorreu a 1 de Setembro de 2021, na Fonte de Santo António, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Benavente."
- },
- {
-  "id": "apresentacao-candidatos-af-santo-estevao-2021",
-  "data": "2021-08-26",
-  "hora": "18:30",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão",
-  "tipo": "Eleições",
-  "local": "Casa do Povo",
-  "freguesia": "Santo Estêvão",
-  "foto": "fotos/apresentacao-candidatos-af-santo-estevao-2021.jpg",
-  "texto": "Autárquicas 2021. Decorreu a 26 de Agosto de 2021, na Casa do Povo, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão."
- },
- {
-  "id": "apresentacao-candidatos-af-barrosa-2021",
-  "data": "2021-08-22",
-  "hora": "17:00",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Barrosa",
-  "tipo": "Eleições",
-  "local": "Jardim do Centro Social",
-  "freguesia": "Barrosa",
-  "foto": "fotos/apresentacao-candidatos-af-barrosa-2021.jpg",
-  "texto": "Autárquicas 2021. Decorreu a 22 de Agosto de 2021 a apresentação pública dos candidatos da CDU à Assembleia de Freguesia da Barrosa."
- },
- {
-  "id": "apresentacao-candidatos-af-samora-correia-2021",
-  "data": "2021-08-12",
-  "hora": "18:30",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Samora Correia",
-  "tipo": "Eleições",
-  "local": "Praça da República",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/apresentacao-candidatos-af-samora-correia-2021.jpg",
-  "texto": "Autárquicas 2021. Decorreu a 12 de Agosto de 2021, na Praça da República, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Samora Correia."
- },
- {
-  "id": "apresentacao-primeiros-candidatos-cdu-benavente-2021",
-  "data": "2021-07-08",
-  "hora": "",
-  "titulo": "Acto público de apresentação dos primeiros candidatos da CDU do concelho de Benavente",
-  "tipo": "Eleições",
-  "local": "Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-primeiros-candidatos-cdu-benavente-2021.jpg",
-  "texto": "Autárquicas 2021. Acto público de apresentação dos primeiros candidatos da CDU aos órgãos autárquicos do concelho de Benavente."
- },
- {
-  "id": "apresentacao-livro-100-anos-de-luta-2021",
-  "data": "2021-06-19",
-  "hora": "15:00",
-  "titulo": "Sessão de apresentação do livro \"100 Anos de Luta\"",
-  "tipo": "Sessão e debate",
-  "local": "Palácio do Infantado",
-  "freguesia": "Samora Correia",
-  "foto": "",
-  "texto": "Com a presença de Patrícia Machado, da Comissão Política do Comité Central do PCP."
- },
- {
-  "id": "comicio-cdu-samora-correia-2019",
-  "titulo": "Comício da CDU com Jerónimo de Sousa",
-  "tipo": "Sessão e debate",
-  "data": "2019-09-25",
-  "hora": "",
-  "local": "Centro Cultural de Samora Correia",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/comicio-cdu-samora-correia-2019.jpg",
-  "texto": "Comício da CDU no Centro Cultural de Samora Correia, com a intervenção de Jerónimo de Sousa, secretário-geral do PCP, na campanha para as eleições legislativas de 2019."
- },
- {
-  "id": "almoco-jeronimo-de-sousa-benavente-2019",
-  "titulo": "Almoço com Jerónimo de Sousa",
-  "tipo": "Convívio",
-  "data": "2019-05-11",
-  "hora": "12:30",
-  "local": "Auditório Nossa Senhora da Paz",
-  "freguesia": "Benavente",
-  "foto": "",
-  "texto": "Almoço com a presença de Jerónimo de Sousa, secretário-geral do PCP."
- },
- {
-  "id": "almoco-98-aniversario-do-pcp-2019",
-  "titulo": "Almoço comemorativo do 98.º aniversário do PCP",
-  "tipo": "Convívio",
-  "data": "2019-03-17",
-  "hora": "",
-  "local": "Coutada Velha",
-  "freguesia": "Benavente",
-  "foto": "fotos/almoco-98-aniversario-do-pcp-2019.jpg",
-  "texto": ""
- },
- {
-  "id": "encontro-cdu-cine-teatro-de-benavente-2017",
-  "titulo": "Encontro CDU",
-  "tipo": "Reunião",
-  "data": "2017-11-21",
-  "hora": "",
-  "local": "Cine-Teatro de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/encontro-cdu-cine-teatro-de-benavente-2017.jpg",
-  "texto": "Decorreu a 21 de Novembro de 2017, no Cine-Teatro de Benavente, um Encontro CDU."
- },
- {
-  "id": "apresentacao-candidatos-af-samora-correia-2017",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Samora Correia",
-  "tipo": "Eleições",
-  "data": "2017-08-14",
-  "hora": "",
-  "local": "Jardins do Palácio do Infantado",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/apresentacao-candidatos-af-samora-correia-2017.jpg",
-  "texto": "Autárquicas 2017. Apresentação pública da lista de candidatos da CDU à Assembleia de Freguesia de Samora Correia, nos jardins do Palácio do Infantado."
- },
- {
-  "id": "apresentacao-candidatos-af-santo-estevao-2017",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão",
-  "tipo": "Eleições",
-  "data": "2017-08-04",
-  "hora": "",
-  "local": "Casa do Povo de Santo Estêvão",
-  "freguesia": "Santo Estêvão",
-  "foto": "fotos/apresentacao-candidatos-af-santo-estevao-2017.jpg",
-  "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão, na Casa do Povo."
- },
- {
-  "id": "apresentacao-candidatos-af-barrosa-2017",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia da Barrosa",
-  "tipo": "Eleições",
-  "data": "2017-07-22",
-  "hora": "",
-  "local": "Centro Social da Barrosa",
-  "freguesia": "Barrosa",
-  "foto": "fotos/apresentacao-candidatos-af-barrosa-2017.jpg",
-  "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia da Barrosa, no Centro Social."
- },
- {
-  "id": "apresentacao-candidatos-af-benavente-2017",
-  "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Benavente",
-  "tipo": "Eleições",
-  "data": "2017-07-21",
-  "hora": "",
-  "local": "Fonte de Santo António",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-candidatos-af-benavente-2017.jpg",
-  "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Benavente, na Fonte de Santo António."
- },
- {
-  "id": "apresentacao-candidatos-cdu-cine-teatro-de-benavente-2017",
-  "titulo": "Apresentação de candidatos da CDU",
-  "tipo": "Eleições",
-  "data": "2017-05-25",
-  "hora": "",
-  "local": "Cine-Teatro de Benavente",
-  "freguesia": "Benavente",
-  "foto": "fotos/apresentacao-candidatos-cdu-cine-teatro-de-benavente-2017.jpg",
-  "texto": "Autárquicas 2017. Apresentação pública de candidatos da CDU no Cine-Teatro de Benavente."
- },
- {
-  "id": "caminhada-cdu-em-defesa-do-sns-2013",
-  "titulo": "Caminhada da CDU em defesa do SNS",
-  "tipo": "Acção e protesto",
-  "data": "2013-07-27",
-  "hora": "08:30",
-  "local": "Fonte de Santo António",
-  "freguesia": "Benavente",
-  "foto": "",
-  "texto": "Caminhada da CDU em defesa do Serviço Nacional de Saúde, com partida junto à Fonte de Santo António e percurso pelas Areias, Santa Cruz, Parque Radical e Parque 25 de Abril, até ao Centro de Saúde de Benavente."
- },
- {
-  "id": "sardinhada-cdu-samora-correia-2013",
-  "titulo": "Sardinhada da CDU em Samora Correia",
-  "tipo": "Convívio",
-  "data": "2013-06-16",
-  "hora": "",
-  "local": "Zona Ribeirinha",
-  "freguesia": "Samora Correia",
-  "foto": "fotos/sardinhada-cdu-samora-correia-2013.jpg",
-  "texto": "Sardinhada da CDU na Zona Ribeirinha de Samora Correia."
- },
- {
-  "id": "apresentacao-primeiros-candidatos-cdu-2013",
-  "titulo": "Apresentação dos primeiros candidatos da CDU",
-  "tipo": "Eleições",
-  "data": "2013-04-16",
-  "hora": "18:15",
-  "local": "Foyer do Cine-Teatro de Benavente",
-  "freguesia": "Benavente",
-  "foto": "",
-  "texto": "Autárquicas 2013. Apresentação dos primeiros cinco candidatos da lista da CDU à Câmara Municipal de Benavente, bem como dos primeiros candidatos à Assembleia Municipal de Benavente e às Juntas de Freguesia da Barrosa, Benavente, Samora Correia e Santo Estêvão."
- }
+  {
+    "titulo": "Sessões \"O Espectro\": O Couraçado Potemkin",
+    "tipo": "Cultura",
+    "data": "2026-12-03",
+    "hora": "21:00",
+    "local": "Centro de Trabalho de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/o-espectro-couracado-potemkin.jpg",
+    "texto": "O Espectro arranca com cinema! A primeira sessão abre com uma obra incontornável: \"O Couraçado Potemkin\" (1925), de Serguei Eisenstein.\n\nOdessa, 1905. Fartos de maus-tratos e de carne podre, os marinheiros do couraçado Potemkin revoltam-se contra os oficiais. A revolta passa do navio para a cidade, onde o povo se junta aos amotinados, até à repressão brutal das tropas czaristas na célebre escadaria de Odessa.\n\nMais de um século depois, o filme continua a lembrar que a dignidade não se pede, conquista-se. E que a força está na unidade de quem trabalha.\n\nA entrada é livre. Confirma a tua presença.",
+    "id": "o-espectro-couracado-potemkin"
+  },
+  {
+    "titulo": "Almoço mensal do PCP",
+    "tipo": "Convívio",
+    "data": "2026-11-26",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/almoco-mensal-do-pcp-novembro-2026.jpg",
+    "texto": "O último almoço do ano foi em Benavente. Obrigado a todos os que se juntaram a nós para conviver, conversar e fazer o balanço de um ano de trabalho e luta no concelho.\n\nEm Janeiro voltamos, desta vez em Samora Correia. Garante já o teu lugar!",
+    "id": "almoco-mensal-do-pcp-novembro-2026"
+  },
+  {
+    "titulo": "Magusto da CDU",
+    "tipo": "Convívio",
+    "data": "2026-11-22",
+    "local": "Barrosa",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/magusto-cdu-barrosa-2026.jpg",
+    "texto": "Realizou-se a 22 de Novembro de 2026, na freguesia da Barrosa, o Magusto da CDU.\n\nUma tarde de convívio e de troca de ideias que permitiu aprofundar a reflexão sobre a acção da CDU e o seu trabalho futuro em prol das populações e do município, bem como prestar contas aos nossos activistas sobre o início do novo mandato autárquico.\n\nO momento de convívio e lanche, com as tradicionais castanhas e água-pé, trouxe calor humano a uma tarde em que o Inverno já se fez sentir.",
+    "id": "magusto-cdu-barrosa-2026"
+  },
+  {
+    "titulo": "Almoço-convívio mensal",
+    "tipo": "Convívio",
+    "data": "2026-10-29",
+    "local": "Centro de Trabalho de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/almoco-convivio-mensal-outubro-2026.jpg",
+    "texto": "Depois da pausa de Verão, retomámos os nossos almoços-convívio mensais. Um momento de encontro e de convívio entre camaradas e amigos, à mesa e à conversa sobre a vida das nossas gentes, os problemas do concelho e a luta que temos pela frente.\n\nQueres participar no próximo almoço? Contacta-nos. Todos são bem-vindos.",
+    "id": "almoco-convivio-mensal-outubro-2026"
+  },
+  {
+    "titulo": "Sardinhada CDU 2026",
+    "tipo": "Convívio",
+    "data": "2026-06-07",
+    "local": "Vale da Asseiceira",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/sardinhada-cdu-2026-barrosa.jpg",
+    "texto": "O Vale da Asseiceira, na Barrosa, encheu-se na tarde de 7 de Junho de convívio, alegria e camaradagem.\n\nVárias gerações de apoiantes, simpatizantes, eleitos e militantes juntaram-se para reafirmar a vontade comum de continuar a trabalhar por uma vida melhor no concelho de Benavente, em todas as suas freguesias.",
+    "id": "sardinhada-cdu-2026-barrosa"
+  },
+  {
+    "titulo": "XII Assembleia da Organização Regional de Santarém do PCP",
+    "tipo": "Reunião",
+    "data": "2026-05-30",
+    "foto": "/fotos/xii-assembleia-da-organizacao-regional-de-santarem.jpg",
+    "texto": "Delegados e convidados da Organização Concelhia de Benavente do PCP à XII Assembleia da Organização Regional de Santarém.\n\nConfiança e luta pelos valores de Abril no distrito de Santarém!",
+    "id": "xii-assembleia-da-organizacao-regional-de-santarem"
+  },
+  {
+    "titulo": "Reunião de eleitos da CDU no concelho de Benavente",
+    "tipo": "Reunião",
+    "data": "2026-04-22",
+    "foto": "/fotos/reuniao-de-eleitos-cdu-concelho-de-benavente-2026.jpg",
+    "texto": "A CDU reuniu eleitos de todos os órgãos autárquicos em que tem representação, com o objectivo de fazer o balanço dos primeiros meses de mandato e coordenar o trabalho para os meses seguintes.",
+    "id": "reuniao-de-eleitos-cdu-concelho-de-benavente-2026"
+  },
+  {
+    "titulo": "Almoço comemorativo do 105.º aniversário do PCP",
+    "tipo": "Convívio",
+    "data": "2026-03-07",
+    "local": "ADRA",
+    "freguesia": "Benavente",
+    "foto": "/fotos/almoco-105-aniversario-do-pcp.jpg",
+    "texto": "Muitas dezenas de militantes e simpatizantes do PCP juntaram-se no dia 7 de Março para celebrar mais um aniversário deste grande colectivo.\n\nUm almoço participado e animado, com uma forte presença de jovens, reforçando a certeza de todos quanto à determinação de novos e antigos militantes de que é possível um país mais justo, mais fraterno, mais desenvolvido - um Portugal com Futuro.\n\nSaudamos os dois novos camaradas que, num acto de coragem e de determinação, decidiram tomar Partido e aderir ao PCP.\n\nUm agradecimento à ADRA por nos ter recebido no seu espaço tão amavelmente.",
+    "id": "almoco-105-aniversario-do-pcp"
+  },
+  {
+    "titulo": "Futuro de Confiança com Honestidade e Competência: comício da CDU com Paulo Raimundo",
+    "tipo": "Sessão e debate",
+    "data": "2025-10-09",
+    "local": "Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/comicio-cdu-samora-correia-paulo-raimundo-2025.jpg",
+    "texto": "\"É um orgulho estar aqui novamente, aqui este concelho com obra à vista, neste concelho com uma gestão autárquica ao serviço - e só ao serviço - da população.\"\n\nFoi com estas palavras que Paulo Raimundo, secretário-geral do PCP, iniciou a sua intervenção no grande comício da CDU em Samora Correia. Um comício com centenas de apoiantes e activistas da CDU, onde se reafirmou a confiança nesta grande obra colectiva e numa grande vitória nas eleições autárquicas de domingo, 12 de Outubro.\n\nDia 12 de Outubro, vote com confiança, vote CDU!",
+    "id": "comicio-cdu-samora-correia-paulo-raimundo-2025"
+  },
+  {
+    "titulo": "Manhã em Família",
+    "tipo": "Convívio",
+    "data": "2025-10-06",
+    "local": "Parque 25 de Abril",
+    "freguesia": "Benavente",
+    "foto": "/fotos/manha-em-familia-parque-25-de-abril-2025.jpg",
+    "texto": "Porque é com actos e acções concretas que se afirma a política (a política diferente, alternativa, centrada na qualidade de vida dos trabalhadores, das populações e das crianças, sempre das crianças), a CDU trouxe para a rua uma das suas principais propostas para o mandato na freguesia de Benavente.\n\nCom alegria, jovialidade e muita animação, o Parque 25 de Abril encheu-se de gente para desfrutar das diversas actividades disponíveis para pessoas de todas as idades: dos insufláveis e pinturas faciais para os mais pequenos à petanca e à sueca para os mais velhos, e até uma sessão de actividade física para todas as idades.\n\nPais, filhos e avós juntos numa pequena amostra do que será Benavente com a CDU: vida, dinamização, inclusão.",
+    "id": "manha-em-familia-parque-25-de-abril-2025"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Câmara, Assembleia Municipal e Assembleias de Freguesia",
+    "tipo": "Eleições",
+    "data": "2025-10-03",
+    "local": "Centro Cultural de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/apresentacao-candidatos-cdu-centro-cultural-samora-correia-2025.jpg",
+    "texto": "A 3 de Outubro de 2025, apresentámos no Centro Cultural de Samora Correia os candidatos da CDU à Câmara, à Assembleia Municipal e às Assembleias de Freguesia.\n\nEquipas de homens e mulheres que amam a sua terra, o seu concelho, e que todos os dias lutam para que nele se viva melhor, com dedicação, com honestidade, com competência. Que no seu dia-a-dia, pela sua acção, trazem à nossa comunidade mais e melhor desporto, mais e melhor cultura, um movimento associativo cada vez mais vibrante e em franco crescimento. Homens e mulheres de trabalho que só poderiam estar neste projecto.\n\nAfirmámos também o direito à cultura para todos, enquanto forma de emancipação social e de crescimento pessoal e colectivo, pois um e outro são indissociáveis. O acesso à livre criação e fruição culturais, luta antiga mas tão actual.\n\nUma saudação a todos os que estiveram presentes. Saímos desta noite com a confiança renovada e com nova energia para o resto da campanha.",
+    "id": "apresentacao-candidatos-cdu-centro-cultural-samora-correia-2025"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU na freguesia de Santo Estêvão",
+    "tipo": "Eleições",
+    "data": "2025-09-18",
+    "local": "Junta de Freguesia de Santo Estêvão",
+    "freguesia": "Santo Estêvão",
+    "foto": "/fotos/apresentacao-candidatos-cdu-santo-estevao-2025.jpg",
+    "texto": "A CDU apresentou à população da freguesia de Santo Estêvão uma equipa de homens e mulheres que trabalham para preservar a cultura e promover o desenvolvimento de Santo Estêvão e Foros de Almada.",
+    "id": "apresentacao-candidatos-cdu-santo-estevao-2025"
+  },
+  {
+    "titulo": "Apresentação da lista da CDU à Freguesia de Benavente",
+    "tipo": "Eleições",
+    "data": "2025-09-02",
+    "local": "Monumento aos Bombeiros",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-lista-cdu-freguesia-de-benavente-2025.jpg",
+    "texto": "Mais de uma centena e meia de simpatizantes, militantes, candidatos ou simplesmente fregueses interessados juntaram-se a 2 de Setembro de 2025 para conhecer a lista da CDU candidata à Freguesia de Benavente.\n\nSão 31 pessoas, de todas as idades, ligadas à vida, envolvidas no movimento associativo, reconhecidas nas suas profissões, valorizadas na sua terra pela sua dedicação, pela sua seriedade, capacidade e envolvimento. A experiência acumulada, aliada ao rejuvenescimento, é a garantia de que não só o projecto mas também a equipa são os que melhor servem a freguesia de Benavente.\n\nHenrique Carlota, candidato a presidente da Junta de Freguesia de Benavente, elencou as prioridades para o mandato, caso o povo entenda reafirmar a sua confiança na CDU (crianças e jovens, defesa e preservação da identidade, espaços públicos, acessibilidades e mais), frisando que \"queremos ganhar para servir\".\n\nPaulo Reis, candidato a presidente da Assembleia Municipal, reafirmou o compromisso de reforçar a participação e a aproximação deste órgão às populações e valorizou a obra realizada pela CDU no município de Benavente ao longo das últimas décadas, rejeitando falsas soluções, populismos e propostas irrealistas.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, apontou o caminho a seguir, com audácia, coragem e vontade de fazer mais e melhor, optimizando e reorganizando os serviços para melhor responder às necessidades das populações e garantindo uma capacidade de execução cada vez maior.\n\nDiogo d'Ávila, do Comité Central do PCP, frisou a confiança no projecto e na equipa apresentada, não deixando de apontar o significado simbólico do local escolhido para esta iniciativa, numa fase da vida nacional marcada pela tragédia dos incêndios que assolaram o País, e recordou as iniciativas do PCP de defesa da floresta e de valorização dos bombeiros que iriam ser votadas na Assembleia da República.\n\nA apresentação da iniciativa ficou a cargo de Sandrina Raquel, candidata a vereadora da Câmara Municipal.",
+    "id": "apresentacao-lista-cdu-freguesia-de-benavente-2025"
+  },
+  {
+    "titulo": "Apresentação da lista da CDU à Freguesia da Barrosa",
+    "tipo": "Eleições",
+    "data": "2025-08-25",
+    "local": "Barrosa",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/apresentacao-lista-cdu-freguesia-da-barrosa-2025.jpg",
+    "texto": "Foram muitas dezenas de pessoas que se juntaram na Barrosa para conhecer a equipa da CDU que se candidata a esta freguesia.\n\nUma equipa com sangue novo, de gente da terra, reconhecida pela sua honestidade, pela sua competência, com provas dadas da sua dedicação à população e à Barrosa.\n\nNelson Lúcio, candidato a presidente da Junta de Freguesia da Barrosa, agradeceu a todos os presentes a moldura humana que ali se formou, afirmou a sua confiança no projecto e nos candidatos e elencou as prioridades da CDU para a freguesia (proximidade, especial atenção aos idosos, uma política que olhe para a juventude e que fixe e atraia os jovens para a freguesia). Apelou ainda à participação popular como a única forma de exercer uma verdadeira democracia, que centre na sua acção e no seu projecto a qualidade de vida das populações.\n\nPaulo Reis, candidato a presidente da Assembleia Municipal, realçou o carácter unitário e progressista da CDU e sublinhou o objectivo de exercer um mandato em que a Assembleia Municipal reforce o seu papel de elemento de participação popular democrática e de garante de transparência e fiscalização, tendo sempre como prioridade a defesa das populações e dos trabalhadores do município.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, saudou os candidatos, afirmou a sua confiança na vitória da CDU em Outubro e explicou como a CDU pretende realizar um mandato de proximidade, articulando entre a Câmara Municipal e as Juntas de Freguesia as soluções para as necessidades do território e das nossas gentes.\n\nCarlos Coutinho, mandatário da candidatura da CDU, reforçou a necessidade de olhar para a juventude como uma camada social com especificidades e necessidades próprias, que requer um olhar atento. Abordou ainda a necessidade de lutar por uma sociedade mais justa, mais fraterna, com menos desigualdades e em que a paz seja um valor universal, recusando a guerra como solução para os conflitos. Recordou os milhares de crianças que todos os anos sofrem às mãos dos interesses da indústria do armamento, com especial brutalidade na Palestina.\n\nA sessão foi apresentada por Rui Semeano, candidato à Assembleia de Freguesia da Barrosa.",
+    "id": "apresentacao-lista-cdu-freguesia-da-barrosa-2025"
+  },
+  {
+    "titulo": "Apresentação da candidatura da CDU aos órgãos autárquicos do município",
+    "tipo": "Eleições",
+    "data": "2025-08-07",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-da-candidatura-da-cdu-2025.jpg",
+    "texto": "\"É aqui que o projecto autárquico da CDU se distingue dos demais, colocando o interesse deste nosso território e daqueles que aqui vivem e trabalham na linha da frente.\n\nPorque queremos um concelho que cresça, sim, mas que cresça com identidade, com justiça, com respeito pelas pessoas e pelo território.\"\n\nHélio Justino, candidato a Presidente da Câmara Municipal de Benavente, na grandiosa apresentação da candidatura da CDU aos órgãos autárquicos do município.",
+    "id": "apresentacao-da-candidatura-da-cdu-2025"
+  },
+  {
+    "titulo": "Apresentação da lista da CDU à Freguesia de Samora Correia",
+    "tipo": "Eleições",
+    "data": "2025-08-02",
+    "local": "Praça da República",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/apresentacao-lista-cdu-freguesia-de-samora-correia-2025.jpg",
+    "texto": "Num ambiente de alegria e confraternização, perto de cem amigos, apoiantes, activistas, candidatos e eleitos da CDU juntaram-se na Praça da República para conhecer a nova equipa liderada por Augusto Marques para a freguesia de Samora Correia.\n\nUma equipa preparada para os novos desafios da freguesia de Samora Correia e para um futuro com muita confiança. Composta por trabalhadores, estudantes e reformados, homens, mulheres e jovens, todos com algo em comum: o seu amor por Samora Correia, a sua vontade de fazer ainda mais e ainda melhor e a sua convicção de que é na CDU que se faz o caminho de desenvolvimento sustentável que queremos para a nossa cidade, bem como para todo o município.\n\nAugusto Marques, então presidente da Junta de Freguesia e candidato, elencou as linhas orientadoras do compromisso eleitoral em construção e expôs a visão de uma Junta de Freguesia ainda mais próxima, mais desburocratizada, constantemente em busca das melhores formas de servir a população.\n\nHélio Justino, candidato a presidente da Câmara Municipal de Benavente, agradeceu a todos os que compunham a equipa em funções e apontou o caminho de desenvolvimento que deve ser feito em parceria com a Câmara Municipal.\n\nDiogo d'Ávila, do Comité Central do PCP, valorizou o trabalho da CDU e expressou orgulho e confiança no projecto para Benavente, não deixando de apontar responsabilidades a quem promete tudo no concelho mas impede as soluções na Assembleia da República.\n\nA sessão foi apresentada por Dora Ramos, também candidata à Assembleia de Freguesia de Samora Correia.",
+    "id": "apresentacao-lista-cdu-freguesia-de-samora-correia-2025"
+  },
+  {
+    "titulo": "Sardinhada da CDU em Samora Correia",
+    "tipo": "Convívio",
+    "data": "2025-06-11",
+    "local": "Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/sardinhada-da-cdu-em-samora-correia.jpg",
+    "texto": "100 activistas, militantes e apoiantes estiveram presentes na Sardinhada da CDU em Samora Correia, com a presença de Hélio Justino, candidato da CDU a Presidente da Câmara de Benavente nas próximas eleições autárquicas.\n\nNum ambiente de alegria e confraternização reafirmou-se a confiança de que a CDU é a força que melhor conhece e pode responder às necessidades do município com este projecto assente no Trabalho, na Honestidade e na Competência.\n\n\"Somos um município que não tem nenhum problema em comparar-se com todos os outros da nossa região. Temos áreas em que fazemos um trabalho de excelência: a educação, a promoção turística que tem crescido muito nos últimos anos, a acção social, a cultura em que somos exemplares, a área do movimento associativo na qual o nosso município é absolutamente diferenciador.\"\n\nHélio Justino, candidato da CDU a Presidente da Câmara Municipal de Benavente.",
+    "id": "sardinhada-da-cdu-em-samora-correia"
+  },
+  {
+    "titulo": "Aqueles que ficaram (em toda a parte todo o mundo tem)",
+    "tipo": "Cultura",
+    "data": "2025-04-19",
+    "freguesia": "Benavente",
+    "foto": "/fotos/documentario-aqueles-que-ficaram.jpg",
+    "texto": "Casa cheia para assistir ao documentário \"Aqueles que ficaram (em toda a parte todo o mundo tem)\" e conversar com a realizadora, Marianela Valverde, ela própria filha de um preso político, e com Herculana Velez, filha de presos políticos e interveniente neste documentário.\n\nUma justa homenagem a quem tudo deu pela liberdade do povo português e pelo derrube do fascismo.",
+    "id": "documentario-aqueles-que-ficaram"
+  },
+  {
+    "titulo": "Jantar do 104.º aniversário do PCP",
+    "tipo": "Convívio",
+    "data": "2025-03-21",
+    "local": "Porto Alto",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/jantar-104-aniversario-do-pcp.jpg",
+    "texto": "Cerca de uma centena de militantes e amigos do PCP juntaram-se na sexta-feira, 21 de Março, no Porto Alto, freguesia de Samora Correia, para assinalar o 104.º aniversário deste grande Partido - o Partido Comunista Português.\n\nNum ambiente fraternal e animado os amigos do PCP e da CDU puderam conviver e reafirmar o seu apoio a este projecto de melhoria da qualidade de vida e das condições de trabalho do nosso povo, defesa do ambiente e da soberania nacional, do desenvolvimento económico produtivo e ligado às necessidades do povo e do País, de igualdade, progresso, justiça social e Paz.\n\nFoi uma noite animada e repleta de anúncios que faremos publicar nos próximos dias, preparando assim a construção das intensas batalhas eleitorais que se avizinham.\n\nAfirmamos aqui a confiança no projecto do PCP, um Partido centenário, o mais antigo mas simultaneamente o mais jovem em Portugal, um Partido com muito mais Futuro do que História porque é o único capaz de responder à exigência maior do momento histórico que atravessamos - a superação revolucionária do capitalismo e construção do Socialismo e do Comunismo em Portugal.",
+    "id": "jantar-104-aniversario-do-pcp"
+  },
+  {
+    "titulo": "Apresentação do Dossier \"Privatização da ANA: Assalto aos Aeroportos\"",
+    "tipo": "Sessão e debate",
+    "data": "2025-02-21",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-dossier-privatizacao-da-ana.jpg",
+    "texto": "Foram muitos os que estiveram presentes na sexta-feira, 21 de Fevereiro, no Centro de Trabalho do PCP para assistir à denúncia do crime económico e político que representou a privatização dos aeroportos nacionais.\n\nDiogo d'Ávila, do CC do PCP e do executivo da Direcção da Organização Regional de Santarém do PCP, dirigiu os trabalhos desta iniciativa.\n\nVasco Cardoso, da Comissão Política do Comité Central do PCP, apresentou o livro e expôs o seu conteúdo.\n\nCarlos Coutinho, Presidente da Câmara Municipal de Benavente e membro da Direcção da Organização Regional de Santarém do PCP, abordou os impactos que esta infraestrutura terá no concelho de Benavente e o trabalho desenvolvido pela autarquia para garantir a defesa dos interesses da população do concelho.",
+    "id": "apresentacao-dossier-privatizacao-da-ana"
+  },
+  {
+    "titulo": "Almoço-Convívio com Bernardino Soares",
+    "tipo": "Convívio",
+    "data": "2025-02-10",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/almoco-convivio-com-bernardino-soares.jpg",
+    "texto": "No dia 10 de Fevereiro, realizou-se o Almoço-Convívio no Centro de Trabalho de Benavente.\n\nO almoço contou com a presença de várias dezenas de militantes e amigos do PCP e da CDU e dos camaradas Diogo d'Ávila, do Secretariado da Direcção da Organização Regional de Santarém do PCP, e Bernardino Soares, do Comité Central do PCP.\n\nNa sua intervenção o camarada Bernardino Soares analisou a situação política nacional e abordou as questões das eleições autárquicas que se avizinham.",
+    "id": "almoco-convivio-com-bernardino-soares"
+  },
+  {
+    "titulo": "Reabertura do Centro de Trabalho de Benavente",
+    "tipo": "Convívio",
+    "data": "2025-01-20",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/reabertura-do-centro-de-trabalho-de-benavente.jpg",
+    "texto": "Na segunda-feira, 20 de Janeiro, deu-se a grande reabertura do Centro de Trabalho do PCP em Benavente.\n\nEste dia foi o culminar de várias semanas de trabalho militante, em que os camaradas, com o seu trabalho, deram corpo a este projecto de reabertura do espaço do Partido com frente para uma das principais avenidas da nossa vila.\n\nContámos com a presença de muitos camaradas e amigos do PCP, bem como eleitos da CDU, que vieram dar o seu apoio, conviver e partilhar experiências e ideias.\n\nCom a reabertura do Centro de Trabalho, que se quer diária, o Partido está assim mais presente e próximo dos seus militantes, dos trabalhadores e da população da vila de Benavente.\n\nObrigado a todos os presentes.\n\nUm agradecimento especial às dezenas de mensagens de saudação e solidariedade que recebemos de camaradas que, pelos mais variados motivos, não puderam estar presentes.\n\nA Luta continua! Viva o PCP!",
+    "id": "reabertura-do-centro-de-trabalho-de-benavente"
+  },
+  {
+    "titulo": "Tira a Cultura da Chuva!",
+    "tipo": "Cultura",
+    "data": "2024-11-23",
+    "local": "Cine-Teatro de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/tira-a-cultura-da-chuva.jpg",
+    "texto": "Foi uma grande iniciativa organizada pelo PCP em defesa do 1% para a Cultura!\n\nCriou-se e fruiu-se da cultura e afirmou-se e defendeu-se esse direito da melhor forma possível - exercendo-o! Contámos com a participação de vários artistas locais, aos quais agradecemos e saudamos, e com a intervenção do camarada Júlio Costa, dos organismos executivos da DORSA.\n\nO PCP reafirma que continuará a lutar por um verdadeiro serviço público de cultura e pelo direito à criação e fruição culturais, garantindo pelo menos 1% do OE para a Cultura.",
+    "id": "tira-a-cultura-da-chuva"
+  },
+  {
+    "titulo": "Grande jantar da CDU no Centro Social do Porto Alto",
+    "tipo": "Convívio",
+    "data": "2024-11-22",
+    "local": "Centro Social do Porto Alto",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/jantar-da-cdu-no-centro-social-do-porto-alto.jpg",
+    "texto": "Perto de uma centena de pessoas juntou-se na sexta-feira, 22 de Novembro, num jantar de apoio à CDU, num convívio fraterno e de onde saímos reforçados para o ano que se avizinha.\n\nNa iniciativa contámos com a intervenção de Augusto Marques, presidente da Junta de Freguesia de Samora Correia, e uma saudação de Diogo d'Ávila, do Comité Central do PCP.\n\nCDU - Sempre contigo, para o que der e vier!",
+    "id": "jantar-da-cdu-no-centro-social-do-porto-alto"
+  },
+  {
+    "titulo": "Almoço-convívio no Centro de Trabalho de Benavente",
+    "tipo": "Convívio",
+    "data": "2024-10-22",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/almoco-convivio-centro-de-trabalho-benavente-2024.jpg",
+    "texto": "Realizou-se no dia 22 de Outubro, no Centro de Trabalho de Benavente do PCP, um almoço-convívio que contou com mais de duas dezenas de militantes e amigos do Partido Comunista Português no concelho, bem como eleitos da CDU nos órgãos da autarquia.\n\nA organização concelhia de Benavente do PCP continua e continuará o seu trabalho de alargamento, contacto e esclarecimento com os trabalhadores, a população, os simpatizantes e os militantes.\n\nA luta continua!",
+    "id": "almoco-convivio-centro-de-trabalho-benavente-2024"
+  },
+  {
+    "titulo": "Reabertura do Centro de Trabalho de Samora Correia",
+    "tipo": "Convívio",
+    "data": "2024-07-26",
+    "local": "Centro de Trabalho de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/reabertura-do-centro-de-trabalho-de-samora-correia.jpg",
+    "texto": "No dia 26 de Julho deu-se a grande reabertura do Centro de Trabalho do PCP em Samora Correia.\n\nContámos com a presença de duas dezenas de camaradas e amigos do PCP, bem como eleitos da CDU, que vieram dar o seu apoio, conviver e partilhar experiências e ideias.\n\nCom a reabertura diária do Centro de Trabalho o PCP está assim mais presente e próximo dos seus militantes, dos trabalhadores e da população da cidade de Samora Correia.\n\nObrigado a todos os presentes. Um agradecimento especial às dezenas de mensagens de saudação e solidariedade que recebemos de camaradas que, pelos mais variados motivos, não puderam estar presentes.",
+    "id": "reabertura-do-centro-de-trabalho-de-samora-correia"
+  },
+  {
+    "titulo": "Audição «Novo Aeroporto de Lisboa, Terceira Travessia e Alta Velocidade Ferroviária - recuperar atrasos, desenvolver o País»",
+    "tipo": "Sessão e debate",
+    "data": "2024-07-08",
+    "local": "Assembleia da República, Lisboa",
+    "texto": "Intervenção de Carlos Coutinho, Presidente da Câmara Municipal de Benavente, na Audição organizada pelo Grupo Parlamentar do PCP.\n\nA Audição contou com a presença de sindicatos, autarquias, plataformas de utentes, representantes das Ordens dos Engenheiros e dos Economistas, entre outras entidades.\n\nEm debate estiveram os projectos anunciados:\n\n- o Novo Aeroporto de Lisboa\n- o transporte ferroviário de alta velocidade\n- a Terceira Travessia do Tejo",
+    "links": [
+      {
+        "url": "https://www.facebook.com/share/v/1ACwZ9b9Y2/",
+        "texto": "Ver a intervenção de Carlos Coutinho"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=qHmi1lcDQfU",
+        "texto": "Assistir à audição completa"
+      }
+    ],
+    "id": "audicao-novo-aeroporto-terceira-travessia-alta-velocidade"
+  },
+  {
+    "titulo": "Convívio \"Abril É Mais Futuro\"",
+    "tipo": "Convívio",
+    "data": "2024-04-24",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/convivio-abril-e-mais-futuro-jcp.jpg",
+    "texto": "Foi assim o convívio \"Abril É Mais Futuro\" organizado pela Juventude Comunista Portuguesa na noite que marcou os 50 anos da Revolução de Abril.\n\nVárias dezenas de jovens marcaram presença e afirmaram que a juventude está com Abril e as suas conquistas. Reafirmaram assim que Abril é mais escola pública, mais SNS, mais transportes, mais salário, mais igualdade e muito mais. Abril é também combater as discriminações e as suas causas, lutar por um País mais democrático, mais justo, mais desenvolvido, mais soberano.\n\nComo disse Lénine, \"A juventude é a chama mais viva da revolução\".\n\nViva a JCP! Viva o PCP! 25 de Abril sempre, fascismo nunca mais!",
+    "id": "convivio-abril-e-mais-futuro-jcp"
+  },
+  {
+    "titulo": "Convívio \"Juventude em Luta\"",
+    "tipo": "Convívio",
+    "data": "2024-03-29",
+    "local": "Centro de Trabalho de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/convivio-juventude-em-luta-jcp.jpg",
+    "texto": "Convívio \"Juventude em Luta\" da JCP de Benavente.\n\nDezenas de jovens marcaram presença ao longo da noite no convívio dos jovens comunistas, que assinalou o início da mobilização para as comemorações do 25 de Abril e do 1.º de Maio e permitiu o convívio e a troca de experiências entre os jovens do concelho e da região.\n\nViva a juventude! Viva a JCP! Viva o PCP!",
+    "id": "convivio-juventude-em-luta-jcp"
+  },
+  {
+    "titulo": "Plenários de militantes e simpatizantes do PCP",
+    "tipo": "Reunião",
+    "data": "2024-03-22",
+    "local": "Benavente e Samora Correia",
+    "foto": "/fotos/plenarios-pcp-benavente-samora-correia-2024.jpg",
+    "texto": "Realizaram-se a 22 de Março de 2024, em Benavente e Samora Correia, os plenários de militantes e simpatizantes do PCP, centrados na análise dos resultados das eleições legislativas e na definição de tarefas imediatas e linhas de trabalho a nível local.\n\nForam dos plenários mais participados dos últimos anos, o que é de valorizar.\n\nCom confiança inabalável nos trabalhadores, nas populações, nos seus militantes e amigos, o PCP continuará a intervir em defesa dos valores de Abril em todas as esferas da vida. A luta continua!",
+    "id": "plenarios-pcp-benavente-samora-correia-2024"
+  },
+  {
+    "titulo": "Almoço de apoiantes da CDU em Samora Correia",
+    "tipo": "Convívio",
+    "data": "2024-03-02",
+    "local": "Casa do Povo",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/almoco-cdu-samora-correia-legislativas-2024.jpg",
+    "texto": "No âmbito da campanha para as eleições legislativas, realizou-se a 2 de Março de 2024 um grande almoço de apoiantes da CDU na Casa do Povo de Samora Correia, com a presença do cabeça de lista pelo distrito de Santarém, Bernardino Soares, e dos também candidatos à Assembleia da República Hélio Justino e Margarida Vieira.",
+    "id": "almoco-cdu-samora-correia-legislativas-2024"
+  },
+  {
+    "titulo": "Tribuna pública em defesa de mais e melhores transportes públicos",
+    "tipo": "Acção e protesto",
+    "data": "2024-02-27",
+    "local": "Samora Correia",
+    "freguesia": "Samora Correia",
+    "texto": "Realizou-se a 27 de Fevereiro de 2024, em Samora Correia, uma tribuna pública em defesa de mais e melhores transportes públicos.\n\nContámos com o contributo de activistas da Juventude CDU, que partilharam a sua experiência enquanto utentes dos serviços de transportes privatizados da região, e com uma saudação e intervenção de Augusto Marques, presidente da Junta de Freguesia de Samora Correia eleito pela CDU.\n\nPelo direito à mobilidade, por passes regionais a 20€, pela constituição de operadores públicos que respondam às necessidades das populações e salvaguardem o ambiente: a 10 de Março, vota CDU!",
+    "id": "tribuna-publica-transportes-samora-correia-2024"
+  },
+  {
+    "titulo": "Sardinhada de arranque da acção de afirmação da CDU",
+    "tipo": "Convívio",
+    "data": "2023-06-18",
+    "local": "Zona Ribeirinha",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/sardinhada-accao-de-afirmacao-cdu-samora-correia-2023.jpg",
+    "texto": "Iniciando a acção de afirmação da CDU, realizou-se a 18 de Junho de 2023 uma sardinhada na Zona Ribeirinha de Samora Correia.\n\nNos dias seguintes, os eleitos e activistas do concelho de Benavente estiveram em contacto com as populações, ouvindo os seus problemas e divulgando as propostas e soluções da CDU.",
+    "id": "sardinhada-accao-de-afirmacao-cdu-samora-correia-2023"
+  },
+  {
+    "titulo": "Encontro com independentes",
+    "tipo": "Sessão e debate",
+    "data": "2023-05-06",
+    "local": "Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/encontro-com-independentes-benavente-2023.jpg",
+    "texto": "O PCP realizou a 6 de Maio de 2023 mais um encontro com independentes sobre a situação, os problemas e as aspirações da população da freguesia de Benavente, sob o lema \"Viver melhor na nossa terra\".\n\nDo encontro saíram valiosos contributos sobre a realidade do concelho e sugestões para melhorar as condições de vida da sua população.",
+    "id": "encontro-com-independentes-benavente-2023"
+  },
+  {
+    "titulo": "Encontro CDU - Concelho de Benavente",
+    "tipo": "Reunião",
+    "data": "2022-11-19",
+    "local": "Centro Social da Barrosa",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/encontro-cdu-concelho-de-benavente-barrosa-2022.jpg",
+    "texto": "Decorreu a 19 de Novembro de 2022, no Centro Social da Barrosa, o Encontro CDU do concelho de Benavente.",
+    "id": "encontro-cdu-concelho-de-benavente-barrosa-2022"
+  },
+  {
+    "titulo": "Debate \"O novo Aeroporto de Lisboa e a proposta do PCP\"",
+    "tipo": "Sessão e debate",
+    "data": "2022-07-14",
+    "hora": "21:00",
+    "local": "Junta de Freguesia de Samora Correia",
+    "freguesia": "Samora Correia",
+    "id": "debate-novo-aeroporto-de-lisboa-proposta-do-pcp-2022"
+  },
+  {
+    "titulo": "XI Assembleia da Organização Regional de Santarém do PCP",
+    "tipo": "Reunião",
+    "data": "2022-06-11",
+    "local": "Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/xi-assembleia-da-organizacao-regional-de-santarem.jpg",
+    "texto": "Decorreu a 11 de Junho de 2022, em Benavente, a XI Assembleia da Organização Regional de Santarém do PCP, sob o lema \"Com os trabalhadores e as populações - Organizar, Intervir, Lutar\".\n\nOs problemas do país, como o aumento do custo de vida, os baixos salários e o fraco investimento público dirigido à criação de infra-estruturas de desenvolvimento e de apoio e estímulo às actividades produtivas, foram o tema central da reunião magna da organização.\n\n\"Acabámos de tomar importantes decisões para o desenvolvimento do nosso trabalho em defesa dos trabalhadores e das populações deste distrito, mas também para a melhoria do funcionamento e reforço do nosso Partido para assegurar com êxito essa defesa\", afirmou Jerónimo de Sousa no encerramento da Assembleia.",
+    "id": "xi-assembleia-da-organizacao-regional-de-santarem"
+  },
+  {
+    "titulo": "Debate sobre a situação internacional",
+    "tipo": "Sessão e debate",
+    "data": "2022-03-23",
+    "local": "Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/debate-situacao-internacional-benavente-2022.jpg",
+    "texto": "Realizou-se a 23 de Março de 2022 uma iniciativa de debate sobre as questões da situação internacional, promovida pela Comissão Concelhia de Benavente, que contou com dezenas de participantes e permitiu aprofundar o conhecimento e a troca de opiniões, particularmente sobre a situação que então se vivia no Leste da Europa.\n\nNesta iniciativa, que contou com a presença de Maurício Miguel, da Secção Internacional do PCP, ficou clara a posição do PCP de defesa da paz e da cooperação entre os povos.",
+    "id": "debate-situacao-internacional-benavente-2022"
+  },
+  {
+    "titulo": "Comício da CDU",
+    "tipo": "Sessão e debate",
+    "data": "2022-01-25",
+    "hora": "21:00",
+    "local": "Centro Cultural de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/comicio-cdu-samora-correia-2022.jpg",
+    "texto": "Com a presença de João Ferreira, membro da Comissão Política do Comité Central do PCP.\n\nCDU em crescendo, com casa cheia no comício em Samora Correia.",
+    "id": "comicio-cdu-samora-correia-2022"
+  },
+  {
+    "titulo": "Sessão pública \"Juventude com direitos\"",
+    "tipo": "Sessão e debate",
+    "data": "2021-12-20",
+    "hora": "18:15",
+    "local": "Centro de Trabalho do PCP",
+    "freguesia": "Benavente",
+    "id": "sessao-publica-juventude-com-direitos-2021"
+  },
+  {
+    "titulo": "Encontro CDU",
+    "tipo": "Reunião",
+    "data": "2021-11-13",
+    "local": "Centro Cultural de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/encontro-cdu-centro-cultural-de-benavente-2021.jpg",
+    "texto": "Decorreu a 13 de Novembro de 2021, no Centro Cultural de Benavente, um Encontro CDU.",
+    "id": "encontro-cdu-centro-cultural-de-benavente-2021"
+  },
+  {
+    "titulo": "Plenário sobre a situação política e social",
+    "tipo": "Reunião",
+    "data": "2021-11-07",
+    "hora": "15:00",
+    "local": "Palácio do Infantado",
+    "freguesia": "Samora Correia",
+    "id": "plenario-situacao-politica-e-social-2021"
+  },
+  {
+    "titulo": "Plenário de militantes da freguesia de Benavente",
+    "tipo": "Reunião",
+    "data": "2021-10-20",
+    "local": "Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/plenario-militantes-freguesia-de-benavente-2021.jpg",
+    "texto": "A 20 de Outubro de 2021, na freguesia de Benavente, militantes do PCP discutiram os resultados das eleições e a situação política, reafirmando o compromisso de prosseguir o trabalho em defesa dos trabalhadores e da população!",
+    "id": "plenario-militantes-freguesia-de-benavente-2021"
+  },
+  {
+    "titulo": "Sessão pública da CDU com Jerónimo de Sousa",
+    "tipo": "Sessão e debate",
+    "data": "2021-09-21",
+    "hora": "19:00",
+    "local": "Auditório da SFUS",
+    "freguesia": "Samora Correia",
+    "texto": "Com a presença de Jerónimo de Sousa, secretário-geral do PCP.",
+    "id": "sessao-publica-cdu-jeronimo-de-sousa-2021"
+  },
+  {
+    "titulo": "Espectáculo com Vitorino Salomé",
+    "tipo": "Cultura",
+    "data": "2021-09-14",
+    "hora": "21:00",
+    "local": "Cine-Teatro de Benavente",
+    "freguesia": "Benavente",
+    "id": "espectaculo-vitorino-salome-2021"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Benavente",
+    "tipo": "Eleições",
+    "data": "2021-09-01",
+    "hora": "18:30",
+    "local": "Fonte de Santo António",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-candidatos-af-benavente-2021.jpg",
+    "texto": "Autárquicas 2021. Decorreu a 1 de Setembro de 2021, na Fonte de Santo António, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Benavente.",
+    "id": "apresentacao-candidatos-af-benavente-2021"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão",
+    "tipo": "Eleições",
+    "data": "2021-08-26",
+    "hora": "18:30",
+    "local": "Casa do Povo",
+    "freguesia": "Santo Estêvão",
+    "foto": "/fotos/apresentacao-candidatos-af-santo-estevao-2021.jpg",
+    "texto": "Autárquicas 2021. Decorreu a 26 de Agosto de 2021, na Casa do Povo, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão.",
+    "id": "apresentacao-candidatos-af-santo-estevao-2021"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Barrosa",
+    "tipo": "Eleições",
+    "data": "2021-08-22",
+    "hora": "17:00",
+    "local": "Jardim do Centro Social",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/apresentacao-candidatos-af-barrosa-2021.jpg",
+    "texto": "Autárquicas 2021. Decorreu a 22 de Agosto de 2021 a apresentação pública dos candidatos da CDU à Assembleia de Freguesia da Barrosa.",
+    "id": "apresentacao-candidatos-af-barrosa-2021"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Samora Correia",
+    "tipo": "Eleições",
+    "data": "2021-08-12",
+    "hora": "18:30",
+    "local": "Praça da República",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/apresentacao-candidatos-af-samora-correia-2021.jpg",
+    "texto": "Autárquicas 2021. Decorreu a 12 de Agosto de 2021, na Praça da República, a apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Samora Correia.",
+    "id": "apresentacao-candidatos-af-samora-correia-2021"
+  },
+  {
+    "titulo": "Acto público de apresentação dos primeiros candidatos da CDU do concelho de Benavente",
+    "tipo": "Eleições",
+    "data": "2021-07-08",
+    "local": "Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-primeiros-candidatos-cdu-benavente-2021.jpg",
+    "texto": "Autárquicas 2021. Acto público de apresentação dos primeiros candidatos da CDU aos órgãos autárquicos do concelho de Benavente.",
+    "id": "apresentacao-primeiros-candidatos-cdu-benavente-2021"
+  },
+  {
+    "titulo": "Sessão de apresentação do livro \"100 Anos de Luta\"",
+    "tipo": "Sessão e debate",
+    "data": "2021-06-19",
+    "hora": "15:00",
+    "local": "Palácio do Infantado",
+    "freguesia": "Samora Correia",
+    "texto": "Com a presença de Patrícia Machado, da Comissão Política do Comité Central do PCP.",
+    "id": "apresentacao-livro-100-anos-de-luta-2021"
+  },
+  {
+    "titulo": "Comício da CDU com Jerónimo de Sousa",
+    "tipo": "Sessão e debate",
+    "data": "2019-09-25",
+    "local": "Centro Cultural de Samora Correia",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/comicio-cdu-samora-correia-2019.jpg",
+    "texto": "Comício da CDU no Centro Cultural de Samora Correia, com a intervenção de Jerónimo de Sousa, secretário-geral do PCP, na campanha para as eleições legislativas de 2019.",
+    "id": "comicio-cdu-samora-correia-2019"
+  },
+  {
+    "titulo": "Almoço com Jerónimo de Sousa",
+    "tipo": "Convívio",
+    "data": "2019-05-11",
+    "hora": "12:30",
+    "local": "Auditório Nossa Senhora da Paz",
+    "freguesia": "Benavente",
+    "texto": "Almoço com a presença de Jerónimo de Sousa, secretário-geral do PCP.",
+    "id": "almoco-jeronimo-de-sousa-benavente-2019"
+  },
+  {
+    "titulo": "Almoço comemorativo do 98.º aniversário do PCP",
+    "tipo": "Convívio",
+    "data": "2019-03-17",
+    "local": "Coutada Velha",
+    "freguesia": "Benavente",
+    "foto": "/fotos/almoco-98-aniversario-do-pcp-2019.jpg",
+    "id": "almoco-98-aniversario-do-pcp-2019"
+  },
+  {
+    "titulo": "Encontro CDU",
+    "tipo": "Reunião",
+    "data": "2017-11-21",
+    "local": "Cine-Teatro de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/encontro-cdu-cine-teatro-de-benavente-2017.jpg",
+    "texto": "Decorreu a 21 de Novembro de 2017, no Cine-Teatro de Benavente, um Encontro CDU.",
+    "id": "encontro-cdu-cine-teatro-de-benavente-2017"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Samora Correia",
+    "tipo": "Eleições",
+    "data": "2017-08-14",
+    "local": "Jardins do Palácio do Infantado",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/apresentacao-candidatos-af-samora-correia-2017.jpg",
+    "texto": "Autárquicas 2017. Apresentação pública da lista de candidatos da CDU à Assembleia de Freguesia de Samora Correia, nos jardins do Palácio do Infantado.",
+    "id": "apresentacao-candidatos-af-samora-correia-2017"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão",
+    "tipo": "Eleições",
+    "data": "2017-08-04",
+    "local": "Casa do Povo de Santo Estêvão",
+    "freguesia": "Santo Estêvão",
+    "foto": "/fotos/apresentacao-candidatos-af-santo-estevao-2017.jpg",
+    "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Santo Estêvão, na Casa do Povo.",
+    "id": "apresentacao-candidatos-af-santo-estevao-2017"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia da Barrosa",
+    "tipo": "Eleições",
+    "data": "2017-07-22",
+    "local": "Centro Social da Barrosa",
+    "freguesia": "Barrosa",
+    "foto": "/fotos/apresentacao-candidatos-af-barrosa-2017.jpg",
+    "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia da Barrosa, no Centro Social.",
+    "id": "apresentacao-candidatos-af-barrosa-2017"
+  },
+  {
+    "titulo": "Apresentação dos candidatos da CDU à Assembleia de Freguesia de Benavente",
+    "tipo": "Eleições",
+    "data": "2017-07-21",
+    "local": "Fonte de Santo António",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-candidatos-af-benavente-2017.jpg",
+    "texto": "Autárquicas 2017. Apresentação pública dos candidatos da CDU à Assembleia de Freguesia de Benavente, na Fonte de Santo António.",
+    "id": "apresentacao-candidatos-af-benavente-2017"
+  },
+  {
+    "titulo": "Apresentação de candidatos da CDU",
+    "tipo": "Eleições",
+    "data": "2017-05-25",
+    "local": "Cine-Teatro de Benavente",
+    "freguesia": "Benavente",
+    "foto": "/fotos/apresentacao-candidatos-cdu-cine-teatro-de-benavente-2017.jpg",
+    "texto": "Autárquicas 2017. Apresentação pública de candidatos da CDU no Cine-Teatro de Benavente.",
+    "id": "apresentacao-candidatos-cdu-cine-teatro-de-benavente-2017"
+  },
+  {
+    "titulo": "Caminhada da CDU em defesa do SNS",
+    "tipo": "Acção e protesto",
+    "data": "2013-07-27",
+    "hora": "08:30",
+    "local": "Fonte de Santo António",
+    "freguesia": "Benavente",
+    "texto": "Caminhada da CDU em defesa do Serviço Nacional de Saúde, com partida junto à Fonte de Santo António e percurso pelas Areias, Santa Cruz, Parque Radical e Parque 25 de Abril, até ao Centro de Saúde de Benavente.",
+    "id": "caminhada-cdu-em-defesa-do-sns-2013"
+  },
+  {
+    "titulo": "Sardinhada da CDU em Samora Correia",
+    "tipo": "Convívio",
+    "data": "2013-06-16",
+    "local": "Zona Ribeirinha",
+    "freguesia": "Samora Correia",
+    "foto": "/fotos/sardinhada-cdu-samora-correia-2013.jpg",
+    "texto": "Sardinhada da CDU na Zona Ribeirinha de Samora Correia.",
+    "id": "sardinhada-cdu-samora-correia-2013"
+  },
+  {
+    "titulo": "Apresentação dos primeiros candidatos da CDU",
+    "tipo": "Eleições",
+    "data": "2013-04-16",
+    "hora": "18:15",
+    "local": "Foyer do Cine-Teatro de Benavente",
+    "freguesia": "Benavente",
+    "texto": "Autárquicas 2013. Apresentação dos primeiros cinco candidatos da lista da CDU à Câmara Municipal de Benavente, bem como dos primeiros candidatos à Assembleia Municipal de Benavente e às Juntas de Freguesia da Barrosa, Benavente, Samora Correia e Santo Estêvão.",
+    "id": "apresentacao-primeiros-candidatos-cdu-2013"
+  },
+  {
+    "titulo": "Apresentação do Grupo de Leitura da Freguesia de Samora Correia do PCP",
+    "tipo": "Sessão e debate",
+    "data": "2026-12-17",
+    "hora": "21:00",
+    "local": "Centro de Trabalho de Samora Correia do PCP",
+    "freguesia": "Samora Correia",
+    "texto": "\"Anda um espectro pela Europa...\"\n\nÉ com estas palavras que Marx e Engels abrem o Manifesto do Partido Comunista, e é delas que nasce o nome do novo clube de leitura: O Espectro!\n\nNão podia haver melhor ponto de partida do que o próprio Manifesto.\n\nA entrada é livre e não é preciso conhecimento prévio de teoria política. Traz as tuas dúvidas, partilha as tuas opiniões. Junta-te a nós na primeira sessão!"
+  }
 ]
