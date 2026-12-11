@@ -1,0 +1,306 @@
+# Painel de gestão do sítio (Pages CMS - https://app.pagescms.org)
+# Descreve que ficheiros se podem editar e com que campos.
+
+media:
+  - name: fotos
+    label: Fotografias
+    input: fotos
+    output: /fotos
+
+content:
+
+  - name: agenda
+    label: Agenda
+    type: file
+    path: conteudo/agenda.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values: [Convívio, Sessão e debate, Cultura, Reunião, Eleições, Acção e protesto]
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: hora
+        label: Hora
+        type: string
+        description: "Formato 21:00. Deixar em branco se não houver."
+      - name: local
+        label: Local
+        type: string
+      - name: freguesia
+        label: Freguesia
+        type: select
+        options:
+          values: [Barrosa, Benavente, Samora Correia, Santo Estêvão]
+      - name: foto
+        label: Fotografia ou cartaz
+        type: image
+      - name: texto
+        label: Texto
+        type: text
+        description: "Parágrafos separados por uma linha em branco."
+      - name: links
+        label: Ligações
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: Endereço
+            type: string
+          - name: texto
+            label: Texto do botão
+            type: string
+      - name: id
+        label: Identificador
+        type: string
+        description: "Opcional. Pode ficar em branco."
+
+  - name: contigo
+    label: Contigo
+    type: file
+    path: conteudo/presencas.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: local
+        label: Local
+        type: string
+      - name: foto
+        label: Fotografia
+        type: image
+      - name: texto
+        label: Texto
+        type: text
+        description: "Parágrafos separados por uma linha em branco."
+      - name: link
+        label: Ligação para uma posição ou moção
+        type: string
+        description: "Opcional. Ex.: #c-identificador-da-posicao ou #m-identificador-da-mocao"
+      - name: linkTexto
+        label: Texto da ligação
+        type: string
+      - name: id
+        label: Identificador
+        type: string
+        description: "Opcional. Pode ficar em branco."
+
+  - name: posicoes
+    label: Posições
+    type: file
+    path: conteudo/posicoes.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+        description: "Se o título do cartaz for diferente, usar o do cartaz."
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values: [Comunicado, Nota de imprensa, Comunicado de imprensa, Nota informativa, Tomada de posição, Declarações, Intervenção, Pergunta ao Governo, Perguntas à Câmara, Notícia]
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: orgao
+        label: Assinado por
+        type: string
+        description: "Ex.: Comissão Concelhia de Benavente do PCP, Grupo Municipal da CDU"
+      - name: foto
+        label: Cartaz ou fotografia
+        type: image
+      - name: legenda
+        label: Legenda da imagem
+        type: string
+      - name: texto
+        label: Texto completo
+        type: text
+        description: "Parágrafos separados por uma linha em branco. Linhas começadas por '- ' são listas. Uma linha só com --- antes da assinatura."
+      - name: destaque
+        label: Destacar na página inicial
+        type: boolean
+        default: false
+      - name: link
+        label: Ligação
+        type: string
+        description: "Opcional. Endereço externo (https://...) ou outra posição/moção (#c-... ou #m-...)."
+      - name: linkTexto
+        label: Texto da ligação
+        type: string
+      - name: id
+        label: Identificador
+        type: string
+        description: "Opcional. Se ficar em branco é criado a partir do título. Não alterar nas posições já publicadas."
+
+  - name: mocoes
+    label: Moções
+    type: file
+    path: conteudo/mocoes.json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values: [Moção, Saudação, Congratulação, Voto de louvor, Voto de pesar, Recomendação]
+      - name: orgao
+        label: Órgão
+        type: select
+        required: true
+        options:
+          values: [Assembleia Municipal de Benavente, Assembleia de Freguesia da Barrosa, Assembleia de Freguesia de Benavente, Assembleia de Freguesia de Samora Correia, Assembleia de Freguesia de Santo Estêvão]
+      - name: data
+        label: Data da sessão
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: votacao
+        label: Votação
+        type: object
+        fields:
+          - name: resultado
+            label: Resultado
+            type: select
+            options:
+              values: [Aprovada, Aprovada por unanimidade, Aprovado, Aprovado por unanimidade, Rejeitada, Rejeitado]
+          - name: favor
+            label: A favor
+            type: string
+            list: true
+            description: "Uma força política por linha. Ex.: CDU (12)"
+          - name: contra
+            label: Contra
+            type: string
+            list: true
+          - name: abstencao
+            label: Abstenção
+            type: string
+            list: true
+      - name: foto
+        label: Imagem
+        type: image
+      - name: legenda
+        label: Legenda da imagem
+        type: string
+      - name: texto
+        label: Texto completo
+        type: text
+        description: "Parágrafos separados por uma linha em branco. Linhas começadas por '- ' são listas."
+      - name: destaque
+        label: Destacar na página inicial
+        type: boolean
+        default: false
+      - name: link
+        label: Ligação
+        type: string
+      - name: linkTexto
+        label: Texto da ligação
+        type: string
+      - name: id
+        label: Identificador
+        type: string
+        description: "Opcional. Se ficar em branco é criado a partir do título. Não alterar nas moções já publicadas."
+
+  - name: eleitos
+    label: Eleitos
+    type: file
+    path: conteudo/eleitos.json
+    list: true
+    fields:
+      - name: orgao
+        label: Órgão
+        type: string
+        required: true
+      - name: eleitos
+        label: Eleitos
+        type: object
+        list: true
+        fields:
+          - name: nome
+            label: Nome
+            type: string
+            required: true
+          - name: cargo
+            label: Cargo
+            type: string
+          - name: foto
+            label: Retrato (formato 4:5, cara na parte de cima)
+            type: image
+            options:
+              path: fotos/eleitos
+
+  - name: contactos
+    label: Contactos
+    type: file
+    path: conteudo/contactos.json
+    fields:
+      - name: email
+        label: Email
+        type: string
+      - name: centros
+        label: Centros de Trabalho
+        type: object
+        list: true
+        fields:
+          - name: nome
+            label: Nome
+            type: string
+          - name: morada
+            label: Morada
+            type: string
+          - name: localidade
+            label: Localidade
+            type: string
+          - name: horario
+            label: Horário de atendimento
+            type: string
+            list: true
+            description: "Uma linha por dia. Ex.: Segundas-feiras, das 20h às 21h"
+
+  - name: redes
+    label: Redes sociais
+    type: file
+    path: conteudo/redes.json
+    list: true
+    fields:
+      - name: rede
+        label: Rede
+        type: select
+        options:
+          values: [Facebook, Instagram, YouTube, TikTok]
+      - name: nome
+        label: Nome da página
+        type: string
+      - name: url
+        label: Endereço
+        type: string
