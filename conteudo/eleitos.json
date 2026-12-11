@@ -1,0 +1,132 @@
+[
+  {
+    "orgao": "Câmara Municipal de Benavente",
+    "eleitos": [
+      {
+        "nome": "Hélio Justino",
+        "cargo": "Vereador",
+        "foto": "fotos/eleitos/helio-justino.jpg"
+      },
+      {
+        "nome": "Carlos Falua",
+        "cargo": "Vereador",
+        "foto": "fotos/eleitos/carlos-falua.jpg"
+      }
+    ]
+  },
+  {
+    "orgao": "Assembleia Municipal de Benavente",
+    "eleitos": [
+      {
+        "nome": "Paulo Reis",
+        "cargo": "Deputado municipal",
+        "foto": "fotos/eleitos/paulo-reis.jpg"
+      },
+      {
+        "nome": "Rogério Justino",
+        "cargo": "Deputado municipal",
+        "foto": "fotos/eleitos/rogerio-justino.jpg"
+      },
+      {
+        "nome": "Ana Pederneira",
+        "cargo": "Deputada municipal",
+        "foto": ""
+      },
+      {
+        "nome": "Joaquim Madruga",
+        "cargo": "Deputado municipal",
+        "foto": "fotos/eleitos/joaquim-madruga.jpg"
+      },
+      {
+        "nome": "Joaquim Castanheiro",
+        "cargo": "Deputado municipal",
+        "foto": ""
+      }
+    ]
+  },
+  {
+    "orgao": "Junta de Freguesia da Barrosa",
+    "eleitos": [
+      {
+        "nome": "Nelson Lúcio",
+        "cargo": "Presidente da Junta de Freguesia",
+        "foto": "fotos/eleitos/nelson-lucio.jpg"
+      },
+      {
+        "nome": "Jéssica Grou",
+        "cargo": "Tesoureira",
+        "foto": "fotos/eleitos/jessica-grou.jpg"
+      },
+      {
+        "nome": "Alexandra Semeano",
+        "cargo": "Secretária",
+        "foto": "fotos/eleitos/alexandra-semeano.jpg"
+      }
+    ]
+  },
+  {
+    "orgao": "Assembleia de Freguesia da Barrosa",
+    "eleitos": [
+      {
+        "nome": "Rui Semeano",
+        "cargo": "Presidente da Assembleia de Freguesia",
+        "foto": "fotos/eleitos/rui-semeano.jpg"
+      },
+      {
+        "nome": "Daniela Marques",
+        "cargo": "Eleita",
+        "foto": "fotos/eleitos/daniela-marques.jpg"
+      },
+      {
+        "nome": "Bruno Machado",
+        "cargo": "Eleito",
+        "foto": ""
+      }
+    ]
+  },
+  {
+    "orgao": "Assembleia de Freguesia de Benavente",
+    "eleitos": [
+      {
+        "nome": "Henrique Carlota",
+        "cargo": "Eleito",
+        "foto": "fotos/eleitos/henrique-carlota.jpg"
+      },
+      {
+        "nome": "Marco Branco",
+        "cargo": "Eleito",
+        "foto": "fotos/eleitos/marco-branco.jpg"
+      },
+      {
+        "nome": "Hugo Abreu",
+        "cargo": "Eleito",
+        "foto": "fotos/eleitos/hugo-abreu.jpg"
+      }
+    ]
+  },
+  {
+    "orgao": "Assembleia de Freguesia de Samora Correia",
+    "eleitos": [
+      {
+        "nome": "Augusto Marques",
+        "cargo": "Eleito",
+        "foto": "fotos/eleitos/augusto-marques.jpg"
+      },
+      {
+        "nome": "Teodora Coutinho",
+        "cargo": "Eleita",
+        "foto": "fotos/eleitos/teodora-coutinho.jpg"
+      },
+      {
+        "nome": "Dora Ramos",
+        "cargo": "Eleita",
+        "foto": "fotos/eleitos/dora-ramos.jpg"
+      },
+      {
+        "nome": "Bruno Santos",
+        "cargo": "Eleito",
+        "foto": "fotos/eleitos/bruno-santos.jpg"
+      }
+    ]
+  }
+]

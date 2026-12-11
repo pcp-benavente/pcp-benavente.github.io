@@ -1,0 +1,20 @@
+{
+  "email": "cdu.concelhobenavente@gmail.com",
+  "centros": [
+    {
+      "nome": "Centro de Trabalho de Benavente",
+      "morada": "Largo Nossa Senhora da Paz, 6",
+      "localidade": "Benavente",
+      "horario": []
+    },
+    {
+      "nome": "Centro de Trabalho de Samora Correia",
+      "morada": "Avenida O Século, n.º 104",
+      "localidade": "Samora Correia",
+      "horario": [
+        "Segundas-feiras, das 20h às 21h",
+        "Quintas-feiras, das 21h às 23h"
+      ]
+    }
+  ]
+}

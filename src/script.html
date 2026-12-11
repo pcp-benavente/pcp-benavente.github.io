@@ -1,0 +1,200 @@
+<script>
+{
+/* O conteúdo do site está na pasta "conteudo": posicoes.json, mocoes.json, eleitos.json, agenda.json e redes.json.
+   Textos integrais em conteudo/textos/<id>.txt (parágrafos separados por linha em branco). Fotografias na pasta "fotos". */
+const I={
+Facebook:'M14 9h3V5h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V9.6c0-.4.3-.6.6-.6Z',
+Instagram:'M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 2.5c-2.6 0-2.9 0-3.9.1C4.9 2.7 2.7 4.9 2.6 8.1 2.5 9.1 2.5 9.4 2.5 12s0 2.9.1 3.9c.1 3.2 2.3 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.2-.1 5.4-2.3 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.2-2.3-5.4-5.5-5.5-1-.1-1.3-.1-3.9-.1Zm0 1.7c2.5 0 2.8 0 3.8.1 2.4.1 3.6 1.3 3.7 3.7.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.4-1.3 3.6-3.7 3.7-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.4-.1-3.6-1.3-3.7-3.7-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.4 1.3-3.6 3.7-3.7 1-.1 1.3-.1 3.8-.1Z',
+YouTube:'M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3Z',
+TikTok:'M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7l-.8-.1a5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5Z'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^(https:\/\/|fotos\/)[^"'<>\s]+$/.test(u||'')?u:'';
+const okId=s=>/^[a-z0-9-]+$/.test(s||'');
+const svg=n=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${I[n]||''}"/></svg>`;
+const MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const MS=MES.map(m=>m.slice(0,3));
+const DIA=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const isD=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||'');
+const dl=d=>{if(!isD(d))return'';const x=new Date(d+'T12:00:00');return `${x.getDate()} ${MES[x.getMonth()]} ${x.getFullYear()}`};
+const list=a=>(a||[]).filter(Boolean).join(', ');
+const res=o=>o.votacao&&o.votacao.resultado?o.votacao.resultado:'';
+const meta=o=>[o.tipo,res(o),o.orgao,dl(o.data)].filter(Boolean).join(' · ');
+const href=o=>`#${o._k}-${o.id}`;
+const fig=(u,alt)=>safe(u)?`<figure class="ph"><img src="${safe(u)}" alt="${esc(alt)}" loading="lazy"></figure>`:'';
+const item=o=>`<li><a href="${href(o)}">${safe(o.foto)?`<div class="th ph"><img src="${safe(o.foto)}" alt="" loading="lazy"></div>`:''}<div><h3>${esc(o.titulo)}</h3><small>${esc(meta(o))}</small></div></a></li>`;
+const ini=n=>String(n||'').trim().split(/\s+/).filter(Boolean).map(w=>w[0]).filter((_,i,a)=>i===0||i===a.length-1).join('').toUpperCase();
+const get=f=>fetch('conteudo/'+f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});
+
+// imagens aparecem suavemente quando carregam
+document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.classList.add('in')},true);
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.classList.add('in')},true);
+// sombra do cabeçalho ao descer
+const hd=document.querySelector('header');let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{hd.classList.toggle('sc',scrollY>4);document.querySelectorAll('section.on .rv:not(.vis)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight){el.classList.add('vis');io&&io.unobserve(el)}});tick=false})},{passive:true});
+// revelação ao entrar no ecrã
+const motion=matchMedia('(prefers-reduced-motion: no-preference)').matches;
+const VT=motion&&!!document.startViewTransition;if(VT)document.documentElement.classList.add('vt');
+const SEL='.pc,.news>li,.ev>li,.agc>li,.ppl>li,.vids>a,.sub,.tp,.idx,.ctr>div,.soc>a,.org>h2,.rows tr,.fol>h2,.page>.lede,.page>.tools';
+const io=motion&&'IntersectionObserver' in window?new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting)return;e.target.style.setProperty('--d',Math.min(n++,8)*70+'ms');e.target.classList.add('vis');io.unobserve(e.target)})},{rootMargin:'0px 0px -24px 0px'}):null;
+const rise=root=>{if(!io||!root)return;root.querySelectorAll(SEL).forEach(el=>{if(el.classList.contains('vis'))return;el.classList.add('rv');io.observe(el)})};
+document.querySelectorAll('.menu a').forEach((a,i)=>a.style.setProperty('--i',i));
+// menu do telemóvel
+const mt=$('mt'),menu=$('menu');
+const setMenu=o=>{mt.setAttribute('aria-expanded',o);menu.classList.toggle('open',o)};
+mt.addEventListener('click',()=>setMenu(mt.getAttribute('aria-expanded')!=='true'));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);mt.focus()}});
+
+Promise.all(['site.json','contactos.json','posicoes.json','mocoes.json','eleitos.json','agenda.json','redes.json','presencas.json'].map(get)).then(([S,K,C,M,EL,E,R,PR])=>{
+// textos e ligações gerais
+const pick=p=>p.split('.').reduce((o,k)=>o&&o[k],S);
+document.querySelectorAll('[data-t]').forEach(el=>el.textContent=pick(el.dataset.t)||'');
+const L=S.ligacoes||{};
+document.querySelectorAll('[data-l]').forEach(a=>{const u=safe(L[a.dataset.l]);if(u)a.href=u+('sub' in a.dataset?'?sub_confirmation=1':'');else a.hidden=true});
+const FR=S.freguesias||[];
+$('fOrg').textContent=[S.organizacao,FR.join(', ')].filter(Boolean).join(' · ');
+// contactos
+const mapQ=c=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([c.morada,c.localidade,'Portugal'].join(', '));
+const mail=/^[^@\s<>"']+@[^@\s<>"']+\.[a-z]{2,}$/i.test(K.email||'')?K.email:'';
+$('ctr').innerHTML=(K.centros||[]).map(c=>`<div><h2>${esc(c.nome)}</h2><p>${esc(c.morada)}<br>${esc(c.localidade)}</p>${(c.horario||[]).length?`<p class="hr"><b>Atendimento</b>${c.horario.map(esc).join('<br>')}</p>`:''}<a class="go" href="${mapQ(c)}" target="_blank" rel="noopener">Ver no mapa</a></div>`).join('')
+  +(mail?`<div><h2>Email</h2><p>Escreve-nos para</p><a class="mail" href="mailto:${mail}">${esc(mail)}</a></div>`:'');
+$('fAd').innerHTML=(K.centros||[]).map(c=>`<span>${esc(c.nome)}: ${esc(c.morada)}, ${esc(c.localidade)}</span>`).join('')+(mail?`<a href="mailto:${mail}">${esc(mail)}</a>`:'');
+
+C=C.filter(o=>okId(o.id)).map(o=>({...o,_k:'c',tipo:o.tipo||'Comunicado'}));
+M=M.filter(o=>okId(o.id)).map(o=>({...o,_k:'m',tipo:o.tipo||'Moção'}));
+const byId={};[...C,...M].forEach(o=>byId[o._k+'-'+o.id]=o);
+
+// destaque: o marcado como destaque, ou a posição mais recente
+const F=[...C,...M].find(o=>o.destaque)||C[0];
+const words=t=>String(t).split(/\s+/).map((w,i)=>`<span class="w" style="--i:${i}">${esc(w)}</span>`).join(' ');
+if(F){const fg=fig(F.foto,F.legenda||F.titulo);$('hero').innerHTML=`<div class="hx${fg?' has':''}"><div><p class="lab">${esc(meta(F))}</p><h1 tabindex="-1"><a href="${href(F)}" aria-label="${esc(F.titulo)}">${words(F.titulo)}</a></h1><a class="go" href="${href(F)}">Ler ${F._k==='m'?'a moção':'a posição'} <span aria-hidden="true">→</span></a></div>${fg?`<a href="${href(F)}" tabindex="-1" aria-hidden="true">${fg}</a>`:''}</div>`}
+$('hM').innerHTML=M.filter(o=>o!==F).slice(0,4).map(o=>`<li><a href="${href(o)}"><small>${esc([o.tipo,res(o)].filter(Boolean).join(' · '))}</small>${esc(o.titulo)}</a></li>`).join('');
+$('homeC').innerHTML=C.filter(o=>o!==F).slice(0,7).map(item).join('');
+const soc=R.map(s=>`<a class="s" href="${safe(s.url)}" target="_blank" rel="noopener">${svg(s.rede)}<span>${esc(s.rede)}</span><small>${esc(s.nome)}</small></a>`).join('');
+$('side').innerHTML=soc;$('soc').innerHTML=soc;
+const V=(S.videos||[]).filter(v=>/^[\w-]{6,20}$/.test(v.id||''));
+const vid=V.map(v=>{const sh=v.formato==='short';const u='https://www.youtube.com/'+(sh?'shorts/':'watch?v=')+v.id;const th='https://i.ytimg.com/vi/'+v.id+(sh?'/oar2.jpg':'/hqdefault.jpg');
+  return `<a href="${u}" target="_blank" rel="noopener" style="--r:${sh?'0.5625':'1.7778'}"><div class="vt"><img src="${th}" alt="" loading="lazy" onerror="this.remove()">${svg('YouTube')}<span class="fb">${esc(v.titulo)}</span></div><h3>${esc(v.titulo)}</h3><small>${sh?'Short':'Vídeo'}</small></a>`}).join('');
+$('vids').innerHTML=vid;
+
+// listas com pesquisa
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const none='<li class="empty">Nenhum documento corresponde à pesquisa.</li>';
+const txt=o=>norm([o.titulo,meta(o)].join(' '));
+const MI=(S.mandato&&S.mandato.inicio)||'';let man='cur';
+const inM=o=>!MI||!o.data||o.data>=MI;
+const hasOld=C.some(o=>!inM(o));
+$('tM').innerHTML=hasOld?`<button data-m="cur" aria-pressed="true">Mandato ${esc((S.mandato&&S.mandato.nome)||'actual')}</button><button data-m="old" aria-pressed="false">Anteriores</button>`:'';
+const drawC=()=>{const q=norm($('q1').value);const r=C.filter(o=>txt(o).includes(q)&&(q||!hasOld||(man==='cur'?inM(o):!inM(o))));$('listC').innerHTML=r.length?r.map(item).join(''):none;if(!q)rise($('listC'))};
+let org='',manM='cur';
+const hasOldM=M.some(o=>!inM(o));
+$('tMM').innerHTML=hasOldM?`<button data-m="cur" aria-pressed="true">Mandato ${esc((S.mandato&&S.mandato.nome)||'actual')}</button><button data-m="old" aria-pressed="false">Anteriores</button>`:'';
+const MA=(S.mandatosAnteriores||[]).slice().sort((a,b)=>b.inicio<a.inicio?-1:1);
+const manOf=o=>{const m=MA.find(m=>o.data>=m.inicio);return m?m.nome:''};
+const oldM=[...new Set(M.filter(o=>o.data&&!inM(o)).map(manOf).filter(Boolean))];
+$('sMM').innerHTML=oldM.map(n=>`<option value="${esc(n)}">Mandato ${esc(n)}</option>`).join('');
+const drawM=()=>{const q=norm($('q2').value);$('fMM').hidden=q||manM!=='old'||oldM.length<2;const sm=$('sMM').value;const r=M.filter(o=>txt(o).includes(q)&&(!org||o.orgao===org)&&(q||!hasOldM||(manM==='cur'?inM(o):!inM(o)&&(!oldM.length||manOf(o)===sm))));$('listM').innerHTML=r.length?r.map(item).join(''):none;if(!q)rise($('listM'))};
+$('sMM').addEventListener('change',drawM);
+$('q1').addEventListener('input',drawC);$('q2').addEventListener('input',drawM);
+const bind=(id,fn,draw,list)=>document.querySelectorAll('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{if(b.getAttribute('aria-pressed')==='true')return;fn(b);document.querySelectorAll('#'+id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}));
+const orgs=[...new Set(M.map(o=>o.orgao).filter(Boolean))];
+$('tO').innerHTML=['',...orgs].map(o=>`<button data-o="${esc(o)}" aria-pressed="${o===''}">${esc(o?o.replace('Assembleia de Freguesia de ','AF ').replace('Assembleia de Freguesia da ','AF ').replace(' de Benavente',''):'Todas')}</button>`).join('');
+bind('tO',b=>org=b.dataset.o,drawM,'listM');bind('tMM',b=>manM=b.dataset.m,drawM,'listM');
+bind('tM',b=>man=b.dataset.m,drawC,'listC');
+drawC();drawM();
+
+// eleitos
+$('orgs').innerHTML=EL.map(g=>`<div class="org"><h2>${esc(g.orgao)}</h2><ul class="ppl">${(g.eleitos||[]).map(x=>`<li><figure class="ph">${safe(x.foto)?`<img src="${safe(x.foto)}" alt="${esc(x.nome)}" loading="lazy">`:`<span class="ini" aria-hidden="true">${esc(ini(x.nome))}</span>`}</figure><b>${esc(x.nome)}</b><span>${esc(x.cargo)}</span></li>`).join('')}</ul></div>`).join('');
+
+const pp=t=>t.split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean).map(p=>{const ls=p.split('\n');return ls.every(l=>/^- /.test(l))?'<ul>'+ls.map(l=>'<li>'+esc(l.slice(2))+'</li>').join('')+'</ul>':'<p>'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('');
+// contigo
+const PRs=(PR||[]).slice().sort((a,b)=>(b.data||'9').localeCompare(a.data||'9'));
+const yrs=[...new Set(PRs.map(x=>(x.data||'').slice(0,4)).filter(Boolean))];let yr='';
+$('tY').innerHTML=yrs.length>1?['',...yrs].map(y=>`<button data-y="${y}" aria-pressed="${y===''}">${y||'Todos'}</button>`).join(''):'';
+const drawP=()=>{const L2=PRs.filter(x=>!yr||(x.data||'').startsWith(yr));$('pres').innerHTML=L2.length?L2.map(x=>`<article class="pc">${safe(x.foto)?`<figure class="ph"><img src="${safe(x.foto)}" alt="${esc(x.local||'')}" loading="lazy"></figure>`:''}<div><small>${esc([dl(x.data),x.local].filter(Boolean).join(' · '))}</small>${x.titulo?`<h3>${esc(x.titulo)}</h3>`:''}${pp(String(x.texto||''))}${/^#[a-z]-[a-z0-9-]+$/.test(x.link||'')?`<p><a class="more" href="${x.link}">${esc(x.linkTexto||'Ler mais')}</a></p>`:''}</div></article>`).join(''):'<p class="empty">Sem registos para já.</p>';;rise($('pres'))};
+drawP();
+bind('tY',b=>yr=b.dataset.y,drawP);
+// programas
+const pdf=f=>/^[a-z0-9-]+\.pdf$/.test(f||'')?'conteudo/programas/'+f:'';
+const prU=p=>p.paginas?'#p-'+p.ficheiro.slice(0,-4):pdf(p.ficheiro);
+const mdIni=String((S.mandato&&S.mandato.inicio)||'').slice(0,4);
+$('prog').innerHTML=[...new Set((S.programas||[]).map(p=>p.mandato))].sort().reverse().map(m=>`<section class="mand"><h2>Mandato ${esc(m)}${m.slice(0,4)===mdIni?'<small>em curso</small>':''}</h2><table class="rows"><tbody>${S.programas.filter(p=>p.mandato===m).map(p=>`<tr><td>${pdf(p.ficheiro)?`<a class="go" style="margin:0;min-height:0" href="${prU(p)}">${esc(p.orgao)}</a>`:esc(p.orgao)}</td><td>${pdf(p.ficheiro)?`<a href="${prU(p)}">Ler programa</a>`:'Em preparação'}</td></tr>`).join('')}</tbody></table></section>`).join('');
+
+// agenda
+E=E.filter(e=>isD(e.data)&&(!e.hora||/^\d{2}:\d{2}$/.test(e.hora))).sort((a,b)=>(a.data+a.hora).localeCompare(b.data+b.hora));
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Lisbon'}).format(new Date());
+const tbd=l=>/a anunciar/i.test(l||'');
+const gcal=e=>{const s=e.data.replace(/-/g,'')+'T'+e.hora.replace(':','')+'00';const[hh,mm]=e.hora.split(':').map(Number);const en=e.data.replace(/-/g,'')+'T'+String(Math.min(hh+2,23)).padStart(2,'0')+String(mm).padStart(2,'0')+'00';
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(e.titulo)+'&dates='+s+'/'+en+'&ctz=Europe/Lisbon&location='+encodeURIComponent(tbd(e.local)?e.freguesia:e.local+', '+e.freguesia)};
+const map=e=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.local+', '+e.freguesia+', Benavente, Portugal');
+const evH=(e,full)=>{const x=new Date(e.data+'T12:00:00');const p=e.data<today;
+  const act=full&&!p&&e.hora?`<div class="act"><a href="${gcal(e)}" target="_blank" rel="noopener">Adicionar ao calendário</a>${tbd(e.local)?'':`<a href="${map(e)}" target="_blank" rel="noopener">Ver no mapa</a>`}</div>`:'';
+  return `<li class="${p?'past':''}"><div class="dt"><b>${x.getDate()}</b><span>${MS[x.getMonth()]}${e.data.slice(0,4)!==today.slice(0,4)?'<br>'+e.data.slice(0,4):''}</span></div><div><h3>${esc(e.titulo)}</h3><p><span class="tm">${DIA[x.getDay()]}${e.hora?', '+esc(e.hora):''}</span>${[e.local,e.freguesia].filter(Boolean).length?' · '+esc([e.local,e.freguesia].filter(Boolean).join(', ')):''}</p>${act}${full?fig(e.foto,e.titulo):''}${full&&e.texto?'<div class="evt">'+pp(String(e.texto))+'</div>':''}${full?(()=>{const L=[...(e.links||[]),...(e.link?[{url:e.link,texto:e.linkTexto}]:[])].filter(l=>safe(l.url));return L.length?`<div class="act">${L.map(l=>`<a href="${safe(l.url)}" target="_blank" rel="noopener">${esc(l.texto||'Ver mais')}</a>`).join('')}</div>`:''})():''}</div></li>`};
+let per='next',fr='',ano='',tp='';
+$('tF').innerHTML=['',...FR].map(f=>`<button data-f="${f}" aria-pressed="${f===''}">${f||'Todo o concelho'}</button>`).join('');
+const TPL={'Convívio':'Convívios','Sessão e debate':'Sessões e debates','Cultura':'Cultura','Reunião':'Reuniões e plenários','Eleições':'Eleições','Acção e protesto':'Acções e protestos'};
+const yrsE=[...new Set(E.filter(e=>e.data<today).map(e=>e.data.slice(0,4)))].sort().reverse();
+$('sA').innerHTML='<option value="">Todos os anos</option>'+yrsE.map(y=>`<option value="${y}">${y}</option>`).join('');
+const tps=Object.keys(TPL).filter(t=>E.some(e=>e.tipo===t)).concat([...new Set(E.map(e=>e.tipo).filter(t=>t&&!TPL[t]))]);
+$('sT').innerHTML='<option value="">Todos os tipos</option>'+tps.map(t=>`<option value="${esc(t)}">${esc(TPL[t]||t)}</option>`).join('');
+const etx=e=>norm([e.titulo,e.local,e.freguesia,e.tipo,TPL[e.tipo],e.texto].join(' '));
+const inF=e=>!fr||e.freguesia===fr||norm(e.local).includes(norm(fr));
+const drawE=()=>{const past=per==='past';$('pastT').hidden=!past;$('nE').hidden=!past;
+  const q=past?norm($('qE').value.trim()):'';const ws=q?q.split(/\s+/):[];
+  let r=E.filter(e=>(past?e.data<today&&!e.exemplo:e.data>=today)&&inF(e));
+  if(past){r=r.filter(e=>(!ano||e.data.startsWith(ano))&&(!tp||e.tipo===tp)&&ws.every(w=>etx(e).includes(w))).reverse()}
+  const grp=past&&!ano&&!q;let html='',y='';
+  r.forEach(e=>{if(grp&&e.data.slice(0,4)!==y){y=e.data.slice(0,4);html+=`<li class="yr" aria-hidden="true">${y}</li>`}html+=evH(e,true)});
+  $('listE').innerHTML=r.length?html:`<li class="empty">${past?(q||ano||tp||fr?'Nenhuma iniciativa corresponde à pesquisa.':'Sem iniciativas anteriores registadas.'):'Sem iniciativas marcadas para já.'}</li>`;
+  if(past)$('nE').textContent=r.length===1?'1 iniciativa':r.length+' iniciativas';
+  if(!q)rise($('listE'))};
+bind('tP',b=>per=b.dataset.p,drawE,'listE');bind('tF',b=>fr=b.dataset.f,drawE,'listE');
+$('qE').addEventListener('input',drawE);
+$('sA').addEventListener('change',e=>{ano=e.target.value;drawE()});
+$('sT').addEventListener('change',e=>{tp=e.target.value;drawE()});
+drawE();
+$('agNote').hidden=!E.some(e=>e.exemplo);
+const MESL=MES;
+const card=e=>{const x=new Date(e.data+'T12:00:00');return `<li><div class="dd"><b>${x.getDate()}</b><span>${MESL[x.getMonth()]}<small>${DIA[x.getDay()]}</small></span></div><h3>${esc(e.titulo)}</h3><p><span class="tm">${esc(e.hora)}</span> · ${esc(e.local)}, ${esc(e.freguesia)}</p><div class="act"><a href="${gcal(e)}" target="_blank" rel="noopener">Adicionar ao calendário</a></div></li>`};
+$('homeE').innerHTML=E.filter(e=>e.data>=today).slice(0,3).map(card).join('')||'<li class="empty">Sem iniciativas marcadas para já.</li>';
+
+// artigo, títulos e rotas
+const SITE='PCP Concelho de '+(S.concelho||'');
+const TT={inicio:'',posicoes:'Posições',mocoes:'Moções',contigo:'Contigo',eleitos:'Eleitos',agenda:'Agenda',programas:'Programas eleitorais',contactos:'Contactos'};
+let title='',req=0;
+const paras=t=>{const[b,s]=t.split(/\n-{3,}\n/);return pp(b)+(s?'<div class="sig">'+pp(s)+'</div>':'')};
+const pending='<p class="empty">O texto integral deste documento ainda não foi carregado.</p>';
+const art=h=>{const o=byId[h];if(!o)return false;const k=o._k;
+  $('aT').textContent=o.titulo;$('aK').textContent=meta(o);
+  $('back').href=k==='c'?'#posicoes':'#mocoes';$('back').textContent=k==='c'?'Posições':'Moções';
+  const v=o.votacao||{};
+  const vot=v.resultado?`<div class="vot"><p>Votação<span>${esc(v.resultado)}</span></p><dl>${[['A favor',v.favor],['Contra',v.contra],['Abstenção',v.abstencao]].filter(x=>list(x[1])).map(x=>`<dt>${x[0]}</dt><dd>${esc(list(x[1]))}</dd>`).join('')}</dl></div>`:'';
+  $('aF').innerHTML=(safe(o.foto)?`<figure><img src="${safe(o.foto)}" alt="${esc(o.legenda||o.titulo)}">${o.legenda?`<figcaption>${esc(o.legenda)}</figcaption>`:''}</figure>`:'')+vot;
+  const n=++req;
+  if(o.texto&&/^[a-z0-9-]+\.txt$/.test(o.texto)){$('aB').innerHTML='<p class="empty">A carregar…</p>';
+    fetch('conteudo/textos/'+o.texto).then(r=>r.ok?r.text():Promise.reject()).then(t=>{if(n===req)$('aB').innerHTML=paras(t)}).catch(()=>{if(n===req)$('aB').innerHTML=pending})}
+  else $('aB').innerHTML=pending;
+  $('aL').innerHTML=/^#[cm]-[a-z0-9-]+$/.test(o.link||'')?`<a class="ext int" href="${o.link}">${esc(o.linkTexto||'Ler também')}</a>`:safe(o.link)?`<a class="ext" href="${safe(o.link)}" target="_blank" rel="noopener">${esc(o.linkTexto||'Ver mais')}</a>`:'';
+  title=o.titulo;return true};
+const prg=h=>{const m=/^p-([a-z0-9-]+)$/.exec(h);if(!m)return false;const p=(S.programas||[]).find(x=>pdf(x.ficheiro)&&x.ficheiro===m[1]+'.pdf'&&x.paginas>0);if(!p)return false;
+  const n=Math.min(+p.paginas,200),base='conteudo/programas/'+m[1]+'/';
+  $('pT').textContent='Programa eleitoral: '+p.orgao;$('pK').textContent='Mandato '+p.mandato+' · '+n+(n===1?' página':' páginas');
+  $('pD').href=$('pD2').href=pdf(p.ficheiro);
+  $('pV').innerHTML=Array.from({length:n},(_,i)=>`<figure><img src="${base}${i+1}.jpg" alt="Página ${i+1} de ${n} do programa eleitoral: ${esc(p.orgao)}, mandato ${esc(p.mandato)}" loading="${i<2?'eager':'lazy'}" decoding="async" width="1100" height="1556"><figcaption>Página ${i+1} de ${n}</figcaption></figure>`).join('');
+  title='Programa eleitoral: '+p.orgao+' ('+p.mandato+')';return true};
+const views=[...document.querySelectorAll('section[data-view]')].map(s=>s.dataset.view);
+let first=true;
+const show=()=>{const h=location.hash.slice(1);const v=art(h)?'artigo':prg(h)?'programa':views.includes(h)&&h!=='artigo'&&h!=='programa'?h:'inicio';
+  document.querySelectorAll('section[data-view]').forEach(s=>s.classList.toggle('on',s.dataset.view===v));
+  const nv=v==='artigo'?$('back').getAttribute('href').slice(1):v==='programa'?'programas':v;
+  document.querySelectorAll('.menu a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+nv?'page':'false'));
+  const t=v==='artigo'||v==='programa'?title:TT[v];document.title=t?t+' · '+SITE:SITE;
+  setMenu(false);window.scrollTo({top:0,behavior:'instant'});
+  rise(document.querySelector('section.on'));
+  if(!first){const h1=document.querySelector('section.on h1');if(h1)h1.focus({preventScroll:true})}
+  first=false};
+const route=()=>{if(VT&&!first){document.startViewTransition(show)}else show()};
+addEventListener('hashchange',route);route();
+}).catch(()=>{document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="wrap page"><p class="lede">Não foi possível carregar o conteúdo. Tenta recarregar a página.</p></div>')});
+}
+</script>

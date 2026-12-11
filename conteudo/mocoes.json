@@ -1,0 +1,508 @@
+[
+ {
+  "id": "em-defesa-do-sap-de-benavente",
+  "titulo": "Em defesa do SAP de Benavente",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2026-06-29",
+  "votacao": {
+   "resultado": "Rejeitada",
+   "favor": [
+    "CDU",
+    "PS"
+   ],
+   "contra": [
+    "PSD",
+    "CDS",
+    "Chega"
+   ],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "em-defesa-do-sap-de-benavente.txt",
+  "destaque": false
+ },
+ {
+  "id": "regionalizacao-um-imperativo-democratico",
+  "titulo": "Regionalização, um imperativo democrático",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2026-06-29",
+  "votacao": {
+   "resultado": "Rejeitada",
+   "favor": [
+    "CDU",
+    "PS"
+   ],
+   "contra": [
+    "PSD",
+    "CDS",
+    "Chega"
+   ],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "regionalizacao-um-imperativo-democratico.txt",
+  "destaque": false
+ },
+ {
+  "id": "saudacao-a-prof-candida-ramos",
+  "titulo": "Saudação Professora Cândida Ramos",
+  "tipo": "Saudação",
+  "orgao": "Assembleia de Freguesia de Samora Correia",
+  "data": "2026-06-11",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "saudacao-a-prof-candida-ramos.txt",
+  "destaque": false
+ },
+ {
+  "id": "mocao-sobre-os-50-anos-da-constituicao-da-republica",
+  "titulo": "Moção sobre os 50 anos da Constituição da República",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2026-04-29",
+  "votacao": {
+   "resultado": "Rejeitada",
+   "favor": [
+    "CDU",
+    "PS"
+   ],
+   "contra": [
+    "PSD",
+    "CDS",
+    "Chega"
+   ],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "mocao-sobre-os-50-anos-da-constituicao-da-republica.txt",
+  "destaque": false
+ },
+ {
+  "id": "saudacao-aos-50-anos-do-poder-local-democratico",
+  "titulo": "Saudação aos 50 anos do Poder Local Democrático",
+  "tipo": "Saudação",
+  "orgao": "Assembleia de Freguesia de Samora Correia",
+  "data": "2026-04-13",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU",
+    "PS"
+   ],
+   "contra": [],
+   "abstencao": [
+    "AD",
+    "Chega"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "saudacao-aos-50-anos-do-poder-local-democratico.txt",
+  "destaque": false
+ },
+ {
+  "id": "pela-defesa-dos-direitos-dos-trabalhadores",
+  "titulo": "Pela defesa dos direitos dos trabalhadores, contra o Pacote Laboral",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2026-02-26",
+  "votacao": {
+   "resultado": "Rejeitada",
+   "favor": [
+    "CDU",
+    "PS"
+   ],
+   "contra": [
+    "PSD",
+    "CDS"
+   ],
+   "abstencao": [
+    "Chega"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "pela-defesa-dos-direitos-dos-trabalhadores.txt",
+  "destaque": false
+ },
+ {
+  "id": "o-grupo-municipal-da-cdu-apoia-a-luta-dos-professores",
+  "titulo": "O Grupo Municipal da CDU apoia a luta dos professores!",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2023-02-28",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (9)",
+    "PSD (7)",
+    "Chega (1)"
+   ],
+   "contra": [],
+   "abstencao": [
+    "PS (5)",
+    "CIMB (1)",
+    "Chega (2)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "o-grupo-municipal-da-cdu-apoia-a-luta-dos-professores.txt",
+  "destaque": false
+ },
+ {
+  "id": "8-de-marco-dia-internacional-da-mulher-2023",
+  "titulo": "8 de Março, Dia Internacional da Mulher: um símbolo da luta das mulheres em defesa dos seus direitos, na lei e na vida",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2023-02-28",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (9)",
+    "PSD (7)",
+    "PS (5)",
+    "CIMB (1)"
+   ],
+   "contra": [],
+   "abstencao": [
+    "Chega (3)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "8-de-marco-dia-internacional-da-mulher-2023.txt",
+  "destaque": false
+ },
+ {
+  "id": "pela-paz-na-ucrania-cessar-fogo-e-dialogo",
+  "titulo": "Pela paz na Ucrânia: cessar-fogo imediato e diálogo entre as partes",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2022-04-27",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (9)",
+    "PSD (6)",
+    "PS (5)",
+    "CIMB (1)"
+   ],
+   "contra": [
+    "Chega (3)"
+   ],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "pela-paz-na-ucrania-cessar-fogo-e-dialogo.txt",
+  "destaque": false
+ },
+ {
+  "id": "voto-de-louvor-sfus",
+  "titulo": "Voto de louvor à Sociedade Filarmónica União Samorense",
+  "tipo": "Voto de louvor",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2021-06-29",
+  "votacao": {
+   "resultado": "Aprovado por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "voto-de-louvor-sfus.txt",
+  "destaque": false
+ },
+ {
+  "id": "congratulacao-desportivo-de-benavente-e-juventude-desportiva-almansor",
+  "titulo": "Subida do Desportivo de Benavente à 1.ª Divisão da AF Santarém e desempenho dos atletas da Juventude Desportiva Almansor",
+  "tipo": "Congratulação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2021-06-29",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "congratulacao-desportivo-de-benavente-e-juventude-desportiva-almansor.txt",
+  "destaque": false
+ },
+ {
+  "id": "evocacao-da-festa-da-amizade-e-solidariedade-com-as-comissoes-de-festas",
+  "titulo": "Evocação da Festa da Amizade e solidariedade para com todas as comissões de festas",
+  "tipo": "Congratulação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2021-06-29",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "evocacao-da-festa-da-amizade-e-solidariedade-com-as-comissoes-de-festas.txt",
+  "destaque": false
+ },
+ {
+  "id": "saudacao-47-aniversario-da-revolucao-de-abril",
+  "titulo": "47.º aniversário da Revolução de Abril",
+  "tipo": "Saudação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2021-04-30",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (12)",
+    "PS (1)"
+   ],
+   "contra": [
+    "PS (6)"
+   ],
+   "abstencao": [
+    "PSD (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "saudacao-47-aniversario-da-revolucao-de-abril.txt",
+  "destaque": false
+ },
+ {
+  "id": "plano-nacional-de-investimento-en118",
+  "titulo": "Plano Nacional de Investimento: EN 118",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-11-27",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (12)",
+    "PSD (6)",
+    "PS (1)"
+   ],
+   "contra": [
+    "PS (6)"
+   ],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "plano-nacional-de-investimento-en118.txt",
+  "destaque": false
+ },
+ {
+  "id": "voto-de-pesar-joaquim-miranda",
+  "titulo": "Voto de pesar por Joaquim Miranda",
+  "tipo": "Voto de pesar",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-11-27",
+  "votacao": {
+   "resultado": "Aprovado por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "voto-de-pesar-joaquim-miranda.txt",
+  "destaque": false
+ },
+ {
+  "id": "mocao-proteccao-civil",
+  "titulo": "Protecção Civil",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-06-29",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU"
+   ],
+   "contra": [],
+   "abstencao": [
+    "PS (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "mocao-proteccao-civil.txt",
+  "destaque": false
+ },
+ {
+  "id": "salvar-centenas-de-mpme",
+  "titulo": "Salvar centenas de MPME: primeiro passo para a retoma económica de que o concelho de Benavente precisa",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-06-29",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU"
+   ],
+   "contra": [
+    "PS (7)"
+   ],
+   "abstencao": [
+    "PSD (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "salvar-centenas-de-mpme.txt",
+  "destaque": false
+ },
+ {
+  "id": "reforco-dos-efectivos-da-gnr-no-concelho-de-benavente",
+  "titulo": "Reforço dos efectivos da GNR no concelho de Benavente",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-06-29",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU",
+    "PSD"
+   ],
+   "contra": [],
+   "abstencao": [
+    "PS (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "reforco-dos-efectivos-da-gnr-no-concelho-de-benavente.txt",
+  "destaque": false,
+  "link": "#c-pergunta-ao-governo-efectivos-da-gnr-no-concelho-de-benavente",
+  "linkTexto": "Ler também a pergunta do PCP ao Governo"
+ },
+ {
+  "id": "pela-criacao-das-regioes-administrativas-2020",
+  "titulo": "Pela criação das regiões administrativas",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2020-06-29",
+  "votacao": {},
+  "foto": "",
+  "legenda": "",
+  "texto": "pela-criacao-das-regioes-administrativas-2020.txt",
+  "destaque": false,
+  "link": "#c-a-farsa-da-eleicao-de-presidente-da-ccdr-lvt",
+  "linkTexto": "Ler também o comunicado sobre a eleição da CCDR-LVT"
+ },
+ {
+  "id": "congratulacao-mes-da-prevencao-dos-maus-tratos-na-infancia",
+  "titulo": "Mês da Prevenção dos Maus-Tratos na Infância",
+  "tipo": "Congratulação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2018-04-27",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "congratulacao-mes-da-prevencao-dos-maus-tratos-na-infancia.txt",
+  "destaque": false
+ },
+ {
+  "id": "congratulacao-ao-atleta-diogo-ganchinho",
+  "titulo": "Congratulação ao atleta Diogo Ganchinho",
+  "tipo": "Congratulação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2018-04-27",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "congratulacao-ao-atleta-diogo-ganchinho.txt",
+  "destaque": false
+ },
+ {
+  "id": "estradas-nacionais-no-municipio-de-benavente",
+  "titulo": "Estradas nacionais no município de Benavente",
+  "tipo": "Moção",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2018-02-28",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (12)",
+    "PS (1)"
+   ],
+   "contra": [
+    "PS (6)"
+   ],
+   "abstencao": [
+    "PSD (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "estradas-nacionais-no-municipio-de-benavente.txt",
+  "destaque": false,
+  "link": "#c-estradas-nacionais-que-atravessam-os-nucleos-urbanos-do-municipio-de-benavente",
+  "linkTexto": "Ler também a pergunta do PCP ao Governo"
+ },
+ {
+  "id": "saudacao-a-confederacao-murpi",
+  "titulo": "Saudação à Confederação MURPI: a MURPI nasceu com os alvores de Abril",
+  "tipo": "Saudação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2018-02-28",
+  "votacao": {
+   "resultado": "Aprovada",
+   "favor": [
+    "CDU (12)"
+   ],
+   "contra": [],
+   "abstencao": [
+    "PS (7)",
+    "PSD (6)"
+   ]
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "saudacao-a-confederacao-murpi.txt",
+  "destaque": false
+ },
+ {
+  "id": "saudacao-aos-organizadores-dos-desfiles-de-carnaval",
+  "titulo": "Saudação aos organizadores dos desfiles de Carnaval no concelho de Benavente",
+  "tipo": "Saudação",
+  "orgao": "Assembleia Municipal de Benavente",
+  "data": "2018-02-28",
+  "votacao": {
+   "resultado": "Aprovada por unanimidade",
+   "favor": [],
+   "contra": [],
+   "abstencao": []
+  },
+  "foto": "",
+  "legenda": "",
+  "texto": "saudacao-aos-organizadores-dos-desfiles-de-carnaval.txt",
+  "destaque": false
+ }
+]

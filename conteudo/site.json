@@ -1,0 +1,157 @@
+{
+ "concelho": "Benavente",
+ "organizacao": "Organização Concelhia de Benavente",
+ "freguesias": [
+  "Barrosa",
+  "Benavente",
+  "Samora Correia",
+  "Santo Estêvão"
+ ],
+ "ligacoes": {
+  "adesao": "https://www.pcp.pt/adere-ao-pcp",
+  "pcp": "https://www.pcp.pt",
+  "youtube": "https://www.youtube.com/@cdu-concelhobenavente"
+ },
+ "tomaPartido": {
+  "titulo": "Toma Partido",
+  "texto": "Junta-te a quem defende os serviços públicos, os direitos de quem trabalha e o Poder Local Democrático.",
+  "botao": "Adere ao PCP"
+ },
+ "textos": {
+  "posicoes": "Comunicados, notas de imprensa e tomadas de posição.",
+  "mocoes": "Moções, saudações e congratulações apresentadas pelos eleitos da CDU na Assembleia Municipal e nas Assembleias de Freguesia.",
+  "eleitos": "Os eleitos da CDU nos órgãos autárquicos do concelho, mandato 2025-2029. Fala com eles sobre os problemas da tua terra.",
+  "agenda": "Iniciativas, bancas de contacto, reuniões abertas e sessões dos órgãos autárquicos no concelho.",
+  "programas": "Os compromissos assumidos pela CDU com as populações do concelho.",
+  "videos": "Os vídeos mais recentes do canal de YouTube.",
+  "contactos": "Tens um problema na tua rua, na tua freguesia ou no teu local de trabalho? O PCP e os eleitos da CDU estão disponíveis para ouvir e intervir.",
+  "contigo": "Nos locais de trabalho, nas ruas e nas lutas das populações. Onde é preciso, estamos presentes."
+ },
+ "programas": [
+  {
+   "orgao": "Câmara Municipal e Assembleia Municipal",
+   "mandato": "2025-2029",
+   "ficheiro": "2025-2029-camara-e-assembleia-municipal.pdf",
+   "paginas": 16
+  },
+  {
+   "orgao": "Freguesia da Barrosa",
+   "mandato": "2025-2029",
+   "ficheiro": "2025-2029-freguesia-da-barrosa.pdf",
+   "paginas": 2
+  },
+  {
+   "orgao": "Freguesia de Benavente",
+   "mandato": "2025-2029",
+   "ficheiro": "2025-2029-freguesia-de-benavente.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Samora Correia",
+   "mandato": "2025-2029",
+   "ficheiro": "2025-2029-freguesia-de-samora-correia.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Santo Estêvão",
+   "mandato": "2025-2029",
+   "ficheiro": "2025-2029-freguesia-de-santo-estevao.pdf",
+   "paginas": 2
+  },
+  {
+   "orgao": "Câmara Municipal e Assembleia Municipal",
+   "mandato": "2021-2025",
+   "ficheiro": "2021-2025-camara-e-assembleia-municipal.pdf",
+   "paginas": 16
+  },
+  {
+   "orgao": "Freguesia da Barrosa",
+   "mandato": "2021-2025",
+   "ficheiro": "2021-2025-freguesia-da-barrosa.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Benavente",
+   "mandato": "2021-2025",
+   "ficheiro": "2021-2025-freguesia-de-benavente.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Samora Correia",
+   "mandato": "2021-2025",
+   "ficheiro": "2021-2025-freguesia-de-samora-correia.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Santo Estêvão",
+   "mandato": "2021-2025",
+   "ficheiro": "2021-2025-freguesia-de-santo-estevao.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Câmara Municipal e Assembleia Municipal",
+   "mandato": "2017-2021",
+   "ficheiro": "2017-2021-camara-e-assembleia-municipal.pdf",
+   "paginas": 12
+  },
+  {
+   "orgao": "Freguesia da Barrosa",
+   "mandato": "2017-2021",
+   "ficheiro": "2017-2021-freguesia-da-barrosa.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Benavente",
+   "mandato": "2017-2021",
+   "ficheiro": "2017-2021-freguesia-de-benavente.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Samora Correia",
+   "mandato": "2017-2021",
+   "ficheiro": "2017-2021-freguesia-de-samora-correia.pdf",
+   "paginas": 4
+  },
+  {
+   "orgao": "Freguesia de Santo Estêvão",
+   "mandato": "2017-2021",
+   "ficheiro": "2017-2021-freguesia-de-santo-estevao.pdf",
+   "paginas": 4
+  }
+ ],
+ "mandato": {
+  "nome": "2025-2029",
+  "inicio": "2025-10-12"
+ },
+ "videos": [
+  {
+   "id": "25uUdGjjYR0",
+   "titulo": "Um ano depois das eleições, Benavente não está melhor",
+   "formato": "video"
+  },
+  {
+   "id": "QKvRAR2oYJI",
+   "titulo": "Outro rumo para o país!",
+   "formato": "short"
+  },
+  {
+   "id": "ZxbHcX8Kqb8",
+   "titulo": "Samora Correia exigiu Casas Para Viver",
+   "formato": "short"
+  }
+ ],
+ "mandatosAnteriores": [
+  {
+   "nome": "2021-2025",
+   "inicio": "2021-09-26"
+  },
+  {
+   "nome": "2017-2021",
+   "inicio": "2017-10-01"
+  },
+  {
+   "nome": "2013-2017",
+   "inicio": "2013-09-29"
+  }
+ ]
+}
