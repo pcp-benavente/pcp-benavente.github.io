@@ -7,7 +7,7 @@ Sítio da Organização Concelhia de Benavente do PCP. É um sítio estático: n
 | Pasta ou ficheiro | O que contém |
 |---|---|
 | `conteudo/*.json` | Todo o conteúdo do sítio (agenda, posições, moções, eleitos, contactos, redes, textos gerais) |
-| `conteudo/textos/` | O texto completo das posições e moções, um ficheiro `.txt` por cada |
+| `conteudo/textos/` | Antigo local dos textos das posições e moções (já não é usado) |
 | `conteudo/programas/` | Programas eleitorais em PDF, e as páginas em imagem para leitura no sítio |
 | `fotos/` | Fotografias da agenda, do Contigo, das posições e moções |
 | `fotos/eleitos/` | Retratos dos eleitos (formato 4:5) |
@@ -16,6 +16,14 @@ Sítio da Organização Concelhia de Benavente do PCP. É um sítio estático: n
 | `build.sh` | Junta as partes de `src/` em `index.html` |
 
 O conteúdo nunca está no código. Para acrescentar ou corrigir alguma coisa, mexe-se apenas nos ficheiros de `conteudo/` e `fotos/`.
+
+## Painel de gestão
+
+A forma mais simples de gerir o conteúdo é o painel em https://app.pagescms.org. Entra-se com a conta do GitHub e cada secção (Agenda, Contigo, Posições, Moções, Eleitos, Contactos, Redes sociais) tem um formulário. Ao guardar, o sítio actualiza-se em um ou dois minutos.
+
+Os formulários estão definidos no ficheiro `.pages.yml`.
+
+Ficam fora do painel e editam-se à mão em `conteudo/site.json`: os programas eleitorais, os mandatos e os textos gerais das páginas.
 
 ## Acrescentar conteúdo
 
@@ -48,7 +56,8 @@ Campos: `id`, `titulo`, `data`, `local`, `foto`, `texto`.
 Campos: `id`, `titulo`, `tipo`, `data`, `orgao`, `foto`, `legenda`, `texto`, `destaque`, `link`, `linkTexto`.
 
 - `tipo`: `Comunicado`, `Nota de imprensa`, `Pergunta`, `Intervenção`, etc.
-- `texto`: nome do ficheiro em `conteudo/textos/` (por exemplo `orcamento-municipal-para-2027.txt`).
+- `texto`: o texto completo.
+- `id`: opcional; se faltar, é criado a partir do título.
 - `link`: endereço externo, ou ligação interna a outro artigo (`#c-<id>` para uma posição, `#m-<id>` para uma moção).
 
 ### Moções (`conteudo/mocoes.json`)
@@ -64,7 +73,7 @@ Como as posições, com mais o campo `votacao`:
 }
 ```
 
-### Ficheiros de texto (`conteudo/textos/*.txt`)
+### Texto das posições e moções
 
 - Parágrafos separados por uma linha em branco.
 - Linhas começadas por `- ` são listas.

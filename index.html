@@ -407,7 +407,7 @@ header.sc{box-shadow:0 1px 0 var(--hl),0 10px 28px var(--shd)}
 <script>
 {
 /* O conteúdo do site está na pasta "conteudo": posicoes.json, mocoes.json, eleitos.json, agenda.json e redes.json.
-   Textos integrais em conteudo/textos/<id>.txt (parágrafos separados por linha em branco). Fotografias na pasta "fotos". */
+   Textos integrais no campo "texto" (parágrafos separados por linha em branco; ainda aceita o nome de um ficheiro em conteudo/textos/). Fotografias na pasta "fotos". */
 const I={
 Facebook:'M14 9h3V5h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V9.6c0-.4.3-.6.6-.6Z',
 Instagram:'M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 2.5c-2.6 0-2.9 0-3.9.1C4.9 2.7 2.7 4.9 2.6 8.1 2.5 9.1 2.5 9.4 2.5 12s0 2.9.1 3.9c.1 3.2 2.3 5.4 5.5 5.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.2-.1 5.4-2.3 5.5-5.5.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-3.2-2.3-5.4-5.5-5.5-1-.1-1.3-.1-3.9-.1Zm0 1.7c2.5 0 2.8 0 3.8.1 2.4.1 3.6 1.3 3.7 3.7.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.4-1.3 3.6-3.7 3.7-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.4-.1-3.6-1.3-3.7-3.7-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.4 1.3-3.6 3.7-3.7 1-.1 1.3-.1 3.8-.1Z',
@@ -415,7 +415,10 @@ YouTube:'M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8
 TikTok:'M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7l-.8-.1a5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5Z'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safe=u=>/^(https:\/\/|fotos\/)[^"'<>\s]+$/.test(u||'')?u:'';
+const safe=u=>{u=String(u||'').replace(/^\/(?=fotos\/)/,'');return /^(https:\/\/|fotos\/)[^"'<>\s]+$/.test(u)?u:''};
+const slug=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80);
+const ids=L=>{const u={};return (L||[]).map(o=>{let i=o.id||slug(o.titulo);if(u[i]&&!o.id){let k=2;while(u[i+'-'+k])k++;i+='-'+k}u[i]=1;return {...o,id:i}})};
+const byD=(a,b)=>(b.data||'9').localeCompare(a.data||'9');
 const okId=s=>/^[a-z0-9-]+$/.test(s||'');
 const svg=n=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${I[n]||''}"/></svg>`;
 const MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -466,8 +469,8 @@ $('ctr').innerHTML=(K.centros||[]).map(c=>`<div><h2>${esc(c.nome)}</h2><p>${esc(
   +(mail?`<div><h2>Email</h2><p>Escreve-nos para</p><a class="mail" href="mailto:${mail}">${esc(mail)}</a></div>`:'');
 $('fAd').innerHTML=(K.centros||[]).map(c=>`<span>${esc(c.nome)}: ${esc(c.morada)}, ${esc(c.localidade)}</span>`).join('')+(mail?`<a href="mailto:${mail}">${esc(mail)}</a>`:'');
 
-C=C.filter(o=>okId(o.id)).map(o=>({...o,_k:'c',tipo:o.tipo||'Comunicado'}));
-M=M.filter(o=>okId(o.id)).map(o=>({...o,_k:'m',tipo:o.tipo||'Moção'}));
+C=ids(C).filter(o=>okId(o.id)).sort(byD).map(o=>({...o,_k:'c',tipo:o.tipo||'Comunicado'}));
+M=ids(M).filter(o=>okId(o.id)).sort(byD).map(o=>({...o,_k:'m',tipo:o.tipo||'Moção'}));
 const byId={};[...C,...M].forEach(o=>byId[o._k+'-'+o.id]=o);
 
 // destaque: o marcado como destaque, ou a posição mais recente
@@ -579,6 +582,7 @@ const art=h=>{const o=byId[h];if(!o)return false;const k=o._k;
   const n=++req;
   if(o.texto&&/^[a-z0-9-]+\.txt$/.test(o.texto)){$('aB').innerHTML='<p class="empty">A carregar…</p>';
     fetch('conteudo/textos/'+o.texto).then(r=>r.ok?r.text():Promise.reject()).then(t=>{if(n===req)$('aB').innerHTML=paras(t)}).catch(()=>{if(n===req)$('aB').innerHTML=pending})}
+  else if(o.texto)$('aB').innerHTML=paras(String(o.texto));
   else $('aB').innerHTML=pending;
   $('aL').innerHTML=/^#[cm]-[a-z0-9-]+$/.test(o.link||'')?`<a class="ext int" href="${o.link}">${esc(o.linkTexto||'Ler também')}</a>`:safe(o.link)?`<a class="ext" href="${safe(o.link)}" target="_blank" rel="noopener">${esc(o.linkTexto||'Ver mais')}</a>`:'';
   title=o.titulo;return true};
